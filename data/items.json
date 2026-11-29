@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-28T03:20:22Z",
+ "generated_at": "2026-11-29T02:06:44Z",
  "sources": [
   {
    "id": "sidefx-news",
@@ -10,7 +10,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "sidefx-forum",
@@ -20,7 +20,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "sidefx-changelog-22",
@@ -28,9 +28,9 @@
    "kind": "rss",
    "tab": "reference",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "sidefx-changelog-21",
@@ -38,9 +38,9 @@
    "kind": "rss",
    "tab": "reference",
    "ok": true,
-   "fetched": 6,
+   "fetched": 7,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "sidefx-forum-learning",
@@ -50,7 +50,7 @@
    "ok": true,
    "fetched": 8,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "sidefx-forum-solaris-karma",
@@ -58,9 +58,9 @@
    "kind": "rss",
    "tab": "tips",
    "ok": true,
-   "fetched": 11,
+   "fetched": 10,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "sidefx-forum-copernicus",
@@ -70,7 +70,7 @@
    "ok": true,
    "fetched": 7,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "sidefx-forum-ja",
@@ -80,7 +80,7 @@
    "ok": true,
    "fetched": 9,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "entagma-site",
@@ -90,7 +90,7 @@
    "ok": true,
    "fetched": 0,
    "not_modified": true,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "qiita-houdini",
@@ -98,9 +98,9 @@
    "kind": "rss",
    "tab": "tips",
    "ok": true,
-   "fetched": 0,
-   "not_modified": true,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "fetched": 4,
+   "not_modified": false,
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "zenn-houdini",
@@ -110,7 +110,7 @@
    "ok": true,
    "fetched": 20,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-sidefx",
@@ -120,7 +120,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-entagma",
@@ -130,7 +130,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-horikawa",
@@ -140,7 +140,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-ninebetween",
@@ -150,7 +150,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-indyzone",
@@ -160,7 +160,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-usdvfx",
@@ -170,7 +170,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-magnus",
@@ -180,7 +180,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-dalvi",
@@ -190,7 +190,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-radu",
@@ -200,7 +200,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-cgartistacademy",
@@ -210,7 +210,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-simonhoudini",
@@ -220,7 +220,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-timvanh",
@@ -230,7 +230,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-adrienlambert",
@@ -240,7 +240,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "youtube-fancher",
@@ -250,7 +250,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "github-sideeffects-sidefxlabs",
@@ -260,7 +260,7 @@
    "ok": true,
    "fetched": 8,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "github-sideeffects-houdiniengineforunreal",
@@ -270,7 +270,7 @@
    "ok": true,
    "fetched": 10,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "github-sideeffects-houdiniengineforunity",
@@ -280,7 +280,7 @@
    "ok": true,
    "fetched": 0,
    "not_modified": true,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "github-sideeffects-houdininiagara",
@@ -290,7 +290,7 @@
    "ok": true,
    "fetched": 8,
    "not_modified": false,
-   "last_ok": "2026-11-28T03:20:22Z"
+   "last_ok": "2026-11-29T02:06:44Z"
   },
   {
    "id": "x",
@@ -301,6 +301,95 @@
   }
  ],
  "items": [
+  {
+   "id": "70c5d872232e0bb9",
+   "tab": "tips",
+   "kind": "rss",
+   "source_id": "qiita-houdini",
+   "source": "Qiita #Houdini",
+   "title": "[Houdni x VEX ]パラメトリック座標uvwとxyzdist() primuv()",
+   "url": "https://qiita.com/maxima_hikky/items/1c764c8b99ef3b2fe8a7",
+   "published": "2026-11-29T00:26:30Z",
+   "excerpt": "はじめに SDFを部分的にへこませるために、ボクセルの中心 @P からメッシュ表面のマスクを読もうとしたら、パラメトリック座標 uvw が出てきました。 xyzdist() を使うと、@P に最も近い表面上の位置が見つかります。その位置を受け取るのが、プリミティブ番号 ...",
+   "tags": [
+    "Qiita",
+    "VEX"
+   ],
+   "lang": "ja",
+   "first_seen": "2026-11-29T02:06:44Z"
+  },
+  {
+   "id": "6ea7c2cb24969a1c",
+   "tab": "tips",
+   "kind": "rss",
+   "source_id": "sidefx-forum",
+   "source": "SideFX フォーラム",
+   "title": "PCG: Scattered points on landscape are offset vertically",
+   "url": "https://www.sidefx.com/forum/topic/104998/",
+   "published": "2026-11-28T21:35:42Z",
+   "excerpt": "I have a landscape in Unreal created with a HDA. I'm trying to use PCG to scatter points on the landscape with another HDA. But the points seem to be offset vertically below the landscape. I'm not su…",
+   "tags": [
+    "Forum",
+    "HDA",
+    "Unreal"
+   ],
+   "lang": "en",
+   "first_seen": "2026-11-29T02:06:44Z"
+  },
+  {
+   "id": "1f0a3ec0272dec46",
+   "tab": "tips",
+   "kind": "rss",
+   "source_id": "sidefx-forum-solaris-karma",
+   "source": "SideFX フォーラム: Solaris と Karma",
+   "title": "Caustics ?",
+   "url": "https://www.sidefx.com/forum/post/464637/",
+   "published": "2026-11-28T16:14:50Z",
+   "excerpt": "luoqiulin i tried the caustic of karma in h21,it seems goog enough, and of cause it will be slower than fake caustic. you only need check EnableCaustics in karmarendersettings. if the caustics not br…",
+   "tags": [
+    "Forum",
+    "Karma"
+   ],
+   "lang": "en",
+   "first_seen": "2026-11-29T02:06:44Z"
+  },
+  {
+   "id": "5d0f56ec37d2fc9d",
+   "tab": "reference",
+   "kind": "github",
+   "source_id": "github-sideeffects-sidefxlabs",
+   "source": "SideFX Labs",
+   "title": "SideFX Labs: 22.0.517",
+   "url": "https://github.com/sideeffects/SideFXLabs/releases/tag/22.0.517",
+   "published": "2026-11-28T05:01:05Z",
+   "excerpt": "",
+   "tags": [
+    "GitHub",
+    "Release notes",
+    "Labs",
+    "H22.0",
+    "Pre-release"
+   ],
+   "lang": "en",
+   "first_seen": "2026-11-29T02:06:44Z"
+  },
+  {
+   "id": "c33ce9ae2c5bfd13",
+   "tab": "reference",
+   "kind": "rss",
+   "source_id": "sidefx-changelog-21",
+   "source": "SideFX 変更履歴 21.0",
+   "title": "21.0.913: Fixed an OpenCL driver error that...",
+   "url": "https://www.sidefx.com/changelog/entry/1007896486/",
+   "published": "2026-11-27T22:46:07Z",
+   "excerpt": "Fixed an OpenCL driver error that could occur when expanding constant layer buffers that used 16-bit float storage with multiple channels.",
+   "tags": [
+    "Release notes",
+    "H21.0"
+   ],
+   "lang": "en",
+   "first_seen": "2026-11-29T02:06:44Z"
+  },
   {
    "id": "d22c637f11e09c26",
    "tab": "tips",
@@ -352,7 +441,24 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-28T03:20:22Z",
-   "views": 834
+   "views": 1427
+  },
+  {
+   "id": "f43338f6a6a68ae0",
+   "tab": "reference",
+   "kind": "rss",
+   "source_id": "sidefx-changelog-22",
+   "source": "SideFX 変更履歴 22.0",
+   "title": "22.0.517: Fixed an OpenCL driver error that...",
+   "url": "https://www.sidefx.com/changelog/entry/1007855683/",
+   "published": "2026-11-27T20:46:50Z",
+   "excerpt": "Fixed an OpenCL driver error that could occur when expanding constant layer buffers that used 16-bit float storage with multiple channels.",
+   "tags": [
+    "Release notes",
+    "H22.0"
+   ],
+   "lang": "en",
+   "first_seen": "2026-11-29T02:06:44Z"
   },
   {
    "id": "8c00bec9373e66b1",
@@ -387,7 +493,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-28T03:20:22Z",
-   "views": 266
+   "views": 345
   },
   {
    "id": "aa4621793d576a86",
@@ -617,7 +723,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-27T03:39:29Z",
-   "views": 461
+   "views": 570
   },
   {
    "id": "e93361b0603b0ae2",
@@ -670,7 +776,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-27T03:39:29Z",
-   "views": 1329
+   "views": 1497
   },
   {
    "id": "yt:V3Ub4-Vt9D4",
@@ -689,7 +795,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-27T03:39:29Z",
-   "views": 3499
+   "views": 3852
   },
   {
    "id": "89c95652ff110ff1",
@@ -761,7 +867,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-26T03:36:24Z",
-   "views": 4268
+   "views": 4545
   },
   {
    "id": "9dfc817552ef388f",
@@ -969,7 +1075,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-26T03:36:24Z",
-   "views": 2167
+   "views": 1967
   },
   {
    "id": "yt:0El01x-81zA",
@@ -988,7 +1094,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-26T03:36:24Z",
-   "views": 2806
+   "views": 2872
   },
   {
    "id": "c0126f59699fdb28",
@@ -1044,7 +1150,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-25T04:14:57Z",
-   "views": 427
+   "views": 433
   },
   {
    "id": "f0cbd8574d1c8648",
@@ -1255,7 +1361,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-25T04:14:57Z",
-   "views": 1035
+   "views": 1043
   },
   {
    "id": "3aeab11029a69972",
@@ -1290,7 +1396,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-25T04:14:57Z",
-   "views": 641
+   "views": 659
   },
   {
    "id": "bd60dbd638bc4a08",
@@ -1379,7 +1485,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-24T05:20:44Z",
-   "views": 611
+   "views": 614
   },
   {
    "id": "3d9fba8b7d882779",
@@ -1414,7 +1520,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-24T05:20:44Z",
-   "views": 1718
+   "views": 1747
   },
   {
    "id": "yt:zu9zsrRFi74",
@@ -1453,7 +1559,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-24T05:20:44Z",
-   "views": 493
+   "views": 512
   },
   {
    "id": "yt:uWWBvo8pEAQ",
@@ -1472,7 +1578,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-24T05:20:44Z",
-   "views": 655
+   "views": 688
   },
   {
    "id": "yt:uB04x7G-fJk",
@@ -1490,7 +1596,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-24T05:20:44Z",
-   "views": 1034
+   "views": 1072
   },
   {
    "id": "yt:tXISM0thh4E",
@@ -1510,7 +1616,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-24T05:20:44Z",
-   "views": 909
+   "views": 983
   },
   {
    "id": "yt:YgZ2XgCbrVE",
@@ -1529,7 +1635,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-24T05:20:44Z",
-   "views": 1565
+   "views": 1642
   },
   {
    "id": "yt:lG80ujzL1fA",
@@ -1766,7 +1872,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-24T05:20:44Z",
-   "views": 1858
+   "views": 1940
   },
   {
    "id": "d82e11f7b4da78c1",
@@ -2808,7 +2914,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-20T02:21:44Z",
-   "views": 1404
+   "views": 1406
   },
   {
    "id": "f3045b143386f5ce",
@@ -3162,7 +3268,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T02:36:36Z",
-   "views": 4076
+   "views": 4098
   },
   {
    "id": "5eee49c58b76a4a2",
@@ -3269,7 +3375,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 7222
+   "views": 7388
   },
   {
    "id": "6702aab2c002c27d",
@@ -3700,26 +3806,6 @@
    "first_seen": "2026-11-18T07:04:11Z"
   },
   {
-   "id": "9d28b45b86a22d1c",
-   "tab": "reference",
-   "kind": "github",
-   "source_id": "github-sideeffects-sidefxlabs",
-   "source": "SideFX Labs",
-   "title": "SideFX Labs: 22.0.505",
-   "url": "https://github.com/sideeffects/SideFXLabs/releases/tag/22.0.505",
-   "published": "2026-11-16T05:01:05Z",
-   "excerpt": "",
-   "tags": [
-    "GitHub",
-    "Release notes",
-    "Labs",
-    "H22.0",
-    "Pre-release"
-   ],
-   "lang": "en",
-   "first_seen": "2026-11-19T06:33:46Z"
-  },
-  {
    "id": "93b7cef532d4e178",
    "tab": "tips",
    "kind": "rss",
@@ -3751,7 +3837,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1919
+   "views": 1921
   },
   {
    "id": "7905f0352444be8a",
@@ -3803,7 +3889,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 1376
+   "views": 1383
   },
   {
    "id": "yt:-05LoJrNQ_I",
@@ -3820,7 +3906,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 2572
+   "views": 2592
   },
   {
    "id": "b6769aad141e4049",
@@ -3854,7 +3940,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1747
+   "views": 1782
   },
   {
    "id": "024ddde778cc9d80",
@@ -4155,7 +4241,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 2540
+   "views": 2564
   },
   {
    "id": "ea0cebb2dc3185e5",
@@ -4207,7 +4293,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1048
+   "views": 1052
   },
   {
    "id": "869ad5697c6bf9b3",
@@ -4364,7 +4450,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 2350
+   "views": 2353
   },
   {
    "id": "yt:4jaizBENyRQ",
@@ -4383,7 +4469,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1796
+   "views": 1803
   },
   {
    "id": "c2f11049e279c487",
@@ -4471,7 +4557,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1013
+   "views": 1037
   },
   {
    "id": "yt:SwjsWmIZtAo",
@@ -4488,7 +4574,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 3005
+   "views": 3016
   },
   {
    "id": "yt:oCj05Fp0tyc",
@@ -4505,7 +4591,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 7106
+   "views": 7143
   },
   {
    "id": "5d7ce2fce19467b2",
@@ -4541,7 +4627,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 6004
+   "views": 6010
   },
   {
    "id": "860dd95adc5048dc",
@@ -4575,7 +4661,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 958
+   "views": 960
   },
   {
    "id": "yt:9Y8dUr99Gv4",
@@ -4592,7 +4678,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 4437
+   "views": 4441
   },
   {
    "id": "yt:KKBR3o38GK4",
@@ -4609,7 +4695,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 1953
+   "views": 1958
   },
   {
    "id": "yt:kOg4AF82xzg",
@@ -4626,7 +4712,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 778
+   "views": 781
   },
   {
    "id": "6a3dd3ae3c3ac712",
@@ -4664,7 +4750,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 992
+   "views": 998
   },
   {
    "id": "yt:VDIsRIsVgsw",
@@ -4681,7 +4767,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 20942
+   "views": 21026
   },
   {
    "id": "c64fafdfebba0221",
@@ -4731,7 +4817,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 2057
+   "views": 2059
   },
   {
    "id": "yt:PeeAvnOyaa4",
@@ -4748,7 +4834,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 2537
+   "views": 2545
   },
   {
    "id": "yt:pOeuG24PUZ8",
@@ -4766,7 +4852,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 3198
+   "views": 3206
   },
   {
    "id": "465dc940d01d8456",
@@ -4818,7 +4904,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 3723
+   "views": 3727
   },
   {
    "id": "yt:Y03l5nxwA00",
@@ -4835,7 +4921,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1638
+   "views": 1640
   },
   {
    "id": "b02bfb3d1b5404cd",
@@ -4869,7 +4955,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1209
+   "views": 1211
   },
   {
    "id": "yt:GE4DH4N2D0c",
@@ -4886,7 +4972,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 3803
+   "views": 3806
   },
   {
    "id": "yt:QoiBoltVDjs",
@@ -4903,7 +4989,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 2564
+   "views": 2580
   },
   {
    "id": "cf6b5e8cf34f3c89",
@@ -4941,7 +5027,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 771
+   "views": 774
   },
   {
    "id": "6f68e6b243405bb6",
@@ -5061,7 +5147,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 4761
+   "views": 4784
   },
   {
    "id": "f0b05eb4ee408f43",
@@ -5127,7 +5213,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 12759
+   "views": 12769
   },
   {
    "id": "yt:4aKv3Pkyj8Y",
@@ -5144,7 +5230,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1200
+   "views": 1202
   },
   {
    "id": "85d60a0243c87c39",
@@ -5181,7 +5267,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1536
+   "views": 1540
   },
   {
    "id": "ab1ad67848b61437",
@@ -5216,7 +5302,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 2034
+   "views": 2033
   },
   {
    "id": "yt:lVL5qz9v23k",
@@ -5233,7 +5319,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 2116
+   "views": 2117
   },
   {
    "id": "yt:8oUbY4aww0s",
@@ -5254,7 +5340,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 1346
+   "views": 1353
   },
   {
    "id": "yt:R_MoYhQ_AmE",
@@ -5290,7 +5376,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1769
+   "views": 1771
   },
   {
    "id": "yt:u5CXPmnVwYw",
@@ -5345,7 +5431,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 1369
+   "views": 1376
   },
   {
    "id": "yt:KYgzXSRfVsw",
@@ -5362,7 +5448,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 2794
+   "views": 2799
   },
   {
    "id": "yt:2T34relmbm8",
@@ -5397,7 +5483,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 6754
+   "views": 6764
   },
   {
    "id": "631b56b5abfb97a6",
@@ -5433,7 +5519,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 3441
+   "views": 3445
   },
   {
    "id": "yt:XDWnekoVCG4",
@@ -5450,7 +5536,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 5529
+   "views": 5533
   },
   {
    "id": "yt:UqB52SmNvXw",
@@ -5470,7 +5556,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1949
+   "views": 1956
   },
   {
    "id": "yt:mlBO92dOdkk",
@@ -5488,7 +5574,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 1473
+   "views": 1474
   },
   {
    "id": "bed0ac79753a7521",
@@ -5611,7 +5697,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 6077
+   "views": 6085
   },
   {
    "id": "dc79171e4adbad03",
@@ -5645,7 +5731,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 6057
+   "views": 6058
   },
   {
    "id": "yt:joU1tumWb7Y",
@@ -5666,7 +5752,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 1454
+   "views": 1460
   },
   {
    "id": "yt:6mgiWm5B6iw",
@@ -5684,7 +5770,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 7913
+   "views": 7915
   },
   {
    "id": "9fabd938ded32c00",
@@ -5719,7 +5805,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 6675
+   "views": 6678
   },
   {
    "id": "2f61ea4a363b6da3",
@@ -5790,7 +5876,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 1311
+   "views": 1312
   },
   {
    "id": "167f74951e401f4d",
@@ -5826,7 +5912,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 2953
+   "views": 2957
   },
   {
    "id": "yt:3uXYs0RHqDA",
@@ -5843,7 +5929,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1357
+   "views": 1358
   },
   {
    "id": "yt:O5bQoAyO7hY",
@@ -5864,7 +5950,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 658
+   "views": 663
   },
   {
    "id": "730a60485a47ef72",
@@ -5919,7 +6005,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1067
+   "views": 1068
   },
   {
    "id": "5a2ce48084ec4a31",
@@ -6036,7 +6122,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 10923
+   "views": 10940
   },
   {
    "id": "9ca0bb1ac0e2bcd0",
@@ -6071,7 +6157,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 961
+   "views": 962
   },
   {
    "id": "yt:27EsQjdUy64",
@@ -6090,7 +6176,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 2914
+   "views": 2915
   },
   {
    "id": "yt:Mypavnx92tw",
@@ -6107,7 +6193,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 3646
+   "views": 3648
   },
   {
    "id": "yt:NJSNt653z-I",
@@ -6125,7 +6211,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 967
+   "views": 968
   },
   {
    "id": "yt:hax6m20SuqY",
@@ -6164,7 +6250,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 583
+   "views": 584
   },
   {
    "id": "d98576edb322cb0e",
@@ -6199,7 +6285,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 4445
+   "views": 4449
   },
   {
    "id": "1e7804a00cf3a902",
@@ -6382,7 +6468,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1538
+   "views": 1540
   },
   {
    "id": "yt:nDPUM8B0vcc",
@@ -6402,7 +6488,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 879
+   "views": 881
   },
   {
    "id": "yt:MuPo6tK8mPs",
@@ -6542,7 +6628,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 2790
+   "views": 2795
   },
   {
    "id": "yt:SGqXg7kZkNY",
@@ -6593,7 +6679,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 437
+   "views": 438
   },
   {
    "id": "yt:4P3LGNlWDjg",
@@ -6610,7 +6696,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 390
+   "views": 389
   },
   {
    "id": "yt:4bdPYraXYiE",
@@ -6627,7 +6713,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 546
+   "views": 548
   },
   {
    "id": "yt:-lPQdcthqVM",
@@ -6678,7 +6764,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 481
+   "views": 482
   },
   {
    "id": "yt:hCCX9O3WaMc",
@@ -6712,7 +6798,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 187
+   "views": 188
   },
   {
    "id": "yt:4PidKtpCvA8",
@@ -6746,7 +6832,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 326
+   "views": 324
   },
   {
    "id": "yt:Mv1HlOX_LAg",
@@ -6783,7 +6869,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 384
+   "views": 386
   },
   {
    "id": "yt:WbR8k_yOrRw",
@@ -6803,7 +6889,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 859
+   "views": 861
   },
   {
    "id": "44a20e5237daa6c0",
@@ -6842,7 +6928,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 496
+   "views": 498
   },
   {
    "id": "2057dca3e7fa3e1e",
@@ -6964,7 +7050,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 783
+   "views": 784
   },
   {
    "id": "d74e338f72aef8f2",
@@ -7037,7 +7123,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 522
+   "views": 524
   },
   {
    "id": "1acedf0fb809ce1d",
@@ -7087,7 +7173,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 881
+   "views": 882
   },
   {
    "id": "c86b7bebab2c8ac6",
@@ -7265,7 +7351,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 558
+   "views": 560
   },
   {
    "id": "dd8b62063e02c560",
@@ -7302,7 +7388,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 1710
+   "views": 1711
   },
   {
    "id": "yt:y9u8hNIFf-4",
@@ -7320,7 +7406,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1033
+   "views": 1035
   },
   {
    "id": "bd89413b29bddf19",
@@ -7565,7 +7651,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 6154
+   "views": 6164
   },
   {
    "id": "f013c57819d7e9bd",
@@ -7636,7 +7722,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 3754
+   "views": 3760
   },
   {
    "id": "4c39e1e1ff055623",
@@ -7673,7 +7759,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 5007
+   "views": 5011
   },
   {
    "id": "yt:aAF46gH5JCU",
@@ -7690,7 +7776,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 8001
+   "views": 8010
   },
   {
    "id": "yt:jZ5I9nNQ75w",
@@ -7707,7 +7793,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 14714
+   "views": 14722
   },
   {
    "id": "58bfe7687c284384",
@@ -7762,7 +7848,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 2051
+   "views": 2052
   },
   {
    "id": "yt:1UaFqGRZJC0",
@@ -7779,7 +7865,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1771
+   "views": 1773
   },
   {
    "id": "844715d970798402",
@@ -7818,7 +7904,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 4245
+   "views": 4248
   },
   {
    "id": "yt:i_Sm-5nNtq8",
@@ -7835,7 +7921,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 846
+   "views": 847
   },
   {
    "id": "yt:hayD5tw73EY",
@@ -7854,7 +7940,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 2413
+   "views": 2419
   },
   {
    "id": "yt:Lwgev4hG2IM",
@@ -7889,7 +7975,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 7936
+   "views": 7937
   },
   {
    "id": "yt:IoFcjhoxDJc",
@@ -7908,7 +7994,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 9283
+   "views": 9296
   },
   {
    "id": "yt:gbTGTgqdKGI",
@@ -7962,7 +8048,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 9010
+   "views": 9024
   },
   {
    "id": "yt:RB7D0Pxfrvs",
@@ -7981,7 +8067,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 1273
+   "views": 1274
   },
   {
    "id": "f1da71140e113c03",
@@ -8016,7 +8102,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 3100
+   "views": 3103
   },
   {
    "id": "yt:FTS46d06EzI",
@@ -8033,7 +8119,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 8068
+   "views": 8074
   },
   {
    "id": "yt:w57jDzNMqOU",
@@ -8051,7 +8137,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 4151
+   "views": 4157
   },
   {
    "id": "yt:1Ti6O6Yfp7U",
@@ -8068,7 +8154,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 2524
+   "views": 2525
   },
   {
    "id": "yt:r2753HA-7RA",
@@ -8085,7 +8171,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 2586
+   "views": 2587
   },
   {
    "id": "ab4460a2cc7cedaa",
@@ -8121,7 +8207,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 7000
+   "views": 7003
   },
   {
    "id": "yt:fZUXruQH9E0",
@@ -8157,7 +8243,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 2614
+   "views": 2615
   },
   {
    "id": "yt:SzrhSG2Ll0I",
@@ -8192,7 +8278,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 3443
+   "views": 3444
   },
   {
    "id": "yt:TYx6zx4kbG8",
@@ -8210,7 +8296,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 2280
+   "views": 2282
   },
   {
    "id": "yt:GHRuXuEb6S0",
@@ -8245,7 +8331,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 3090
+   "views": 3094
   },
   {
    "id": "yt:ylbU8_PbcBI",
@@ -8300,7 +8386,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 2644
+   "views": 2645
   },
   {
    "id": "yt:sa7HS-oSCzI",
@@ -8354,7 +8440,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 813
+   "views": 814
   },
   {
    "id": "yt:uaBDFjlgsCg",
@@ -8371,7 +8457,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 25452
+   "views": 25456
   },
   {
    "id": "yt:G7SnVk4Jj8U",
@@ -8389,7 +8475,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 2897
+   "views": 2898
   },
   {
    "id": "yt:Q4R7AeCf-Os",
@@ -8408,7 +8494,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 5397
+   "views": 5398
   },
   {
    "id": "yt:MHDL1hekOq0",
@@ -8582,7 +8668,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 633
+   "views": 635
   },
   {
    "id": "yt:Rve8IKzVWkI",
@@ -8618,7 +8704,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 15088
+   "views": 15093
   },
   {
    "id": "yt:9B-H1U6BMeg",
@@ -8707,7 +8793,7 @@
    ],
    "lang": "ja",
    "first_seen": "2026-11-19T06:33:46Z",
-   "views": 1156
+   "views": 1158
   },
   {
    "id": "yt:W4SG-OXoJtc",
@@ -8747,7 +8833,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 9144
+   "views": 9146
   },
   {
    "id": "7fe6179c8f3e0bf2",
@@ -8782,7 +8868,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 2898
+   "views": 2899
   },
   {
    "id": "e504d90cf320df1e",
@@ -8818,7 +8904,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 3490
+   "views": 3491
   },
   {
    "id": "yt:wFXA3aC1NKY",
@@ -8836,7 +8922,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 7455
+   "views": 7459
   },
   {
    "id": "yt:6J9uQSVXZgA",
@@ -8855,7 +8941,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 28102
+   "views": 28111
   },
   {
    "id": "yt:6YPnEP0_XJk",
@@ -8875,7 +8961,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 26028
+   "views": 26038
   },
   {
    "id": "yt:n5EJM3mA_Dw",
@@ -8893,7 +8979,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 2320
+   "views": 2322
   },
   {
    "id": "yt:bIGOF5nvPtA",
@@ -8910,7 +8996,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 18508
+   "views": 18512
   },
   {
    "id": "yt:FB5-zOhiHgs",
@@ -8928,7 +9014,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 19184
+   "views": 19187
   },
   {
    "id": "yt:c9Xu9YEZaKs",
@@ -8947,7 +9033,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 27736
+   "views": 27745
   },
   {
    "id": "yt:O-lCDNv-9ag",
@@ -8965,7 +9051,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 8111
+   "views": 8112
   },
   {
    "id": "yt:Xs2tHiVFKF0",
@@ -8983,7 +9069,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 57258
+   "views": 57284
   },
   {
    "id": "yt:kMpYf2FrJws",
@@ -9002,7 +9088,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 5401
+   "views": 5402
   },
   {
    "id": "d9f9b8ad0cca7997",
@@ -9038,7 +9124,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 7640
+   "views": 7641
   },
   {
    "id": "yt:DJfkTV3Pivc",
@@ -9056,7 +9142,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 43672
+   "views": 43686
   },
   {
    "id": "yt:kYCT743alVI",
@@ -9076,7 +9162,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 39377
+   "views": 39405
   },
   {
    "id": "yt:F7_B-BA6C1o",
@@ -9096,7 +9182,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 28424
+   "views": 28431
   },
   {
    "id": "yt:GEXhbwPn3Zc",
@@ -9113,7 +9199,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 5191
+   "views": 5192
   },
   {
    "id": "yt:vwB-gY7j22s",
@@ -9149,7 +9235,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 29520
+   "views": 29531
   },
   {
    "id": "yt:d_8EEfIe1Lk",
@@ -9169,7 +9255,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 17361
+   "views": 17366
   },
   {
    "id": "yt:cE-Bbdspu_8",
@@ -9188,7 +9274,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 53536
+   "views": 53546
   },
   {
    "id": "yt:ul85ejWgnvY",
@@ -9207,7 +9293,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 23546
+   "views": 23549
   },
   {
    "id": "yt:OfPoK_T3XNU",
@@ -9227,7 +9313,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 31628
+   "views": 31631
   },
   {
    "id": "yt:O0jQwM3GLBs",
@@ -9263,7 +9349,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 11065
+   "views": 11067
   },
   {
    "id": "yt:nQuVoXEAziU",
@@ -9281,7 +9367,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-18T07:04:11Z",
-   "views": 40345
+   "views": 40354
   },
   {
    "id": "yt:9GUJz3d8S4o",
@@ -9316,7 +9402,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 5658
+   "views": 5661
   },
   {
    "id": "yt:dc4g1l4rxOU",
@@ -9334,7 +9420,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 7054
+   "views": 7056
   },
   {
    "id": "yt:gfS6ylg9vbA",
@@ -9369,7 +9455,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 63533
+   "views": 63544
   },
   {
    "id": "yt:rgeMOOJ6M5g",
@@ -9404,7 +9490,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 57248
+   "views": 57249
   },
   {
    "id": "yt:GOMN8Ywh3c8",
@@ -9422,7 +9508,7 @@
    ],
    "lang": "en",
    "first_seen": "2026-11-19T06:56:50Z",
-   "views": 44668
+   "views": 44669
   },
   {
    "id": "yt:dH_8GcVkfwg",
