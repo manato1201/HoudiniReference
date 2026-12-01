@@ -135,8 +135,16 @@
       l2.appendChild(filterButton(c, catCounts[c], S.cat === c, function () { S.cat = S.cat === c ? "" : c; S.id = ""; renderPanel(); sync(); }));
     });
     g2.appendChild(l2); side.appendChild(g2);
+    window.requestAnimationFrame(function () { fitSide(side); });
     return side;
   }
+
+  /** 絞り込みの列が画面より背が高いときは、追従(sticky)をやめる。下の項目が画面の外に取り残されないように */
+  function fitSide(side) {
+    if (!side || !side.isConnected) return;
+    side.classList.toggle("is-tall", side.scrollHeight > window.innerHeight - 32);
+  }
+  window.addEventListener("resize", function () { fitSide(document.querySelector(".n-side")); });
 
   function nodeCard(n) {
     var li = el("li", "ncard");

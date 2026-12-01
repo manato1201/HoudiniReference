@@ -224,7 +224,8 @@ input[type="search"]:focus-visible, select:focus-visible { border-color: var(--a
 
 /* ノードタブ */
 .nodes-panel { display: grid; grid-template-columns: 1fr; gap: var(--s5); padding-top: var(--s4); }
-@media (min-width: 900px) { .nodes-panel { grid-template-columns: 240px minmax(0, 1fr); align-items: start; } .n-side { position: sticky; top: var(--s4); max-height: calc(100vh - 2 * var(--s4)); overflow-y: auto; padding-right: var(--s1); } }
+@media (min-width: 900px) { .nodes-panel { grid-template-columns: 240px minmax(0, 1fr); align-items: start; } .n-side { position: sticky; top: var(--s4); padding-right: var(--s1); } .n-side.is-tall { position: static; } }
+/* 絞り込みの列は、中に別のスクロールを作らない(下の項目が見切れるため)。画面より背が高いときは追従をやめてページと一緒に流す(nodes.js の fitSide) */
 .nodes-panel[hidden] { display: none; }
 .n-side { display: flex; flex-direction: column; gap: var(--s4); min-width: 0; }
 .n-h { margin: 0 0 var(--s2); font-size: var(--fs-0); font-weight: 600; letter-spacing: .02em; color: var(--h-label); }
