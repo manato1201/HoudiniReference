@@ -13,6 +13,7 @@ from .feeds import FeedError
 from .github import fetch_github_releases, github_sources
 from .httpclient import FetchError, Fetcher, redact
 from .items import fetch_feed_source, iso, youtube_api_search
+from .spam import drop_spam
 from .textutil import detect_lang, title_key
 from .xapi import TOKEN_ENV, XCollector
 
@@ -248,6 +249,7 @@ def run(
         if i["id"] in updated:
             i["excerpt"] = updated[i["id"]]
     items = dedupe_titles(merge(items, new_items), config_order)
+    items, spam = drop_spam(items)  # 保存済みの分にも当てる(過去に入った広告も次の収集で消える)
     for i in items:  # 過去に保存した項目にも言語を付ける
         if i.get("lang") not in ("ja", "en"):
             i["lang"] = detect_lang(f"{i.get('title', '')} {i.get('excerpt', '')}")
@@ -269,5 +271,5 @@ def run(
     write_json(data_dir / "fetch_state.json", fetch_state)
     if site_data_dir:
         sync_site_data(data_dir, site_data_dir)
-    out.write(json.dumps({"items": len(public_items), "x_items_local_only": 0 if publish_x else len(x_items), "sources": [{k: s.get(k) for k in ("id", "ok", "fetched", "skipped", "error")} for s in statuses]}, ensure_ascii=False, indent=1) + "\n")
+    out.write(json.dumps({"items": len(public_items), "spam_dropped": len(spam), "x_items_local_only": 0 if publish_x else len(x_items), "sources": [{k: s.get(k) for k in ("id", "ok", "fetched", "skipped", "error")} for s in statuses]}, ensure_ascii=False, indent=1) + "\n")
     return 1 if attempted and ok_count == 0 else 0
