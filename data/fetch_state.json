@@ -9,7 +9,7 @@
  },
  "https://www.sidefx.com/changelog/rss/22_0/": {
   "etag": "",
-  "last_modified": "Tue, 01 Dec 2026 22:48:46 GMT"
+  "last_modified": "Wed, 02 Dec 2026 21:29:18 GMT"
  },
  "https://www.sidefx.com/changelog/rss/21_0/": {
   "etag": "",
@@ -32,19 +32,19 @@
   "last_modified": ""
  },
  "https://qiita.com/tags/houdini/feed": {
-  "etag": "W/\"a1e07dbe0d4c613fe03055aa5ad2badf\"",
+  "etag": "W/\"5a13e9728ea7d6495713f614134cc9fc\"",
   "last_modified": ""
  },
  "https://zenn.dev/topics/houdini/feed": {
   "etag": "",
-  "last_modified": "Wed, 02 Dec 2026 16:49:56 GMT"
+  "last_modified": "Thu, 03 Dec 2026 21:00:33 GMT"
  },
  "https://api.github.com/repos/sideeffects/SideFXLabs/releases?per_page=8": {
-  "etag": "W/\"17fb08adc7def3c8ae07a0d7a49f6a65e6ca69f60f04da6faf38c6c6c0665767\"",
+  "etag": "W/\"0c5cf4a0af576626b3060f9d6c45ae64517f8203012092cf42df2b64f7ab421f\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniEngineForUnreal/releases?per_page=10": {
-  "etag": "W/\"f480b54ac9047ef134091cd0472281af92cbe75f2023f0f2de388153fa34f126\"",
+  "etag": "W/\"c86f49d2dc7313af58c3377449c83c78c2a0cbdffdf94fb34861258e8123bec2\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniEngineForUnity/releases?per_page=10": {
@@ -52,7 +52,7 @@
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniNiagara/releases?per_page=8": {
-  "etag": "W/\"9fa824ec2fc5b5fc65a74d5c09135cb2fd317a7bff3d72d95c22e5c20de937b7\"",
+  "etag": "W/\"8ced02b0795d3fd52d981fe2cf6b06661bc10dcc9ffa04fcd046626fe60ebf76\"",
   "last_modified": ""
  },
  "https://www.sidefx.com/forum/feeds/forum/10/": {
@@ -81,7 +81,7 @@
  },
  "https://www.sidefx.com/forum/feeds/forum/71/": {
   "etag": "",
-  "last_modified": "Mon, 12 Oct 2026 23:07:27 GMT"
+  "last_modified": "Thu, 03 Dec 2026 05:10:53 GMT"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCfGN9OlJF9KakdyUK04M3cA": {
   "etag": "",
@@ -93,7 +93,7 @@
  },
  "https://entagma.com/feed/": {
   "etag": "",
-  "last_modified": "Thu, 19 Nov 2026 16:30:00 GMT"
+  "last_modified": "Thu, 03 Dec 2026 16:30:00 GMT"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCkJxTflKEWfmoqlQA9QxTOA": {
   "etag": "",
