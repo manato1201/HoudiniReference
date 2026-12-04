@@ -9,11 +9,11 @@
  },
  "https://www.sidefx.com/changelog/rss/22_0/": {
   "etag": "",
-  "last_modified": "Wed, 02 Dec 2026 21:29:18 GMT"
+  "last_modified": "Thu, 03 Dec 2026 17:11:43 GMT"
  },
  "https://www.sidefx.com/changelog/rss/21_0/": {
   "etag": "",
-  "last_modified": "Tue, 01 Dec 2026 11:35:13 GMT"
+  "last_modified": "Thu, 03 Dec 2026 17:11:47 GMT"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCegWLyW4CYzph4dYW-gYy0g": {
   "etag": "",
@@ -37,22 +37,22 @@
  },
  "https://zenn.dev/topics/houdini/feed": {
   "etag": "",
-  "last_modified": "Thu, 03 Dec 2026 21:00:33 GMT"
+  "last_modified": "Fri, 04 Dec 2026 09:01:00 GMT"
  },
  "https://api.github.com/repos/sideeffects/SideFXLabs/releases?per_page=8": {
-  "etag": "W/\"0c5cf4a0af576626b3060f9d6c45ae64517f8203012092cf42df2b64f7ab421f\"",
+  "etag": "W/\"da14629cc02f52ad6a31ad846b08dce717268a16ab8fde403af724a56500b3d4\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniEngineForUnreal/releases?per_page=10": {
-  "etag": "W/\"c86f49d2dc7313af58c3377449c83c78c2a0cbdffdf94fb34861258e8123bec2\"",
+  "etag": "W/\"dc2cce923a9254b933d9b9138c3d302940f7fa84e8dab1bb8177d740d304ae0e\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniEngineForUnity/releases?per_page=10": {
-  "etag": "W/\"3d261802745da9e65f4d6259fcabd1c53e216611f17e6ac9a8f3c02c75aeed52\"",
+  "etag": "W/\"87efb9533708d92b7a56156495f8fc212776041f7bfa3ca956bfc7eea052ccbd\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniNiagara/releases?per_page=8": {
-  "etag": "W/\"8ced02b0795d3fd52d981fe2cf6b06661bc10dcc9ffa04fcd046626fe60ebf76\"",
+  "etag": "W/\"62913d5f11970d537ed2beb80663ce0a02c77d49244880976658092c5f761bff\"",
   "last_modified": ""
  },
  "https://www.sidefx.com/forum/feeds/forum/10/": {
