@@ -5,7 +5,7 @@
  },
  "https://www.sidefx.com/forum/feeds/topics/": {
   "etag": "",
-  "last_modified": "Sat, 05 Dec 2026 10:34:25 GMT"
+  "last_modified": "Sun, 06 Dec 2026 22:36:19 GMT"
  },
  "https://www.sidefx.com/changelog/rss/22_0/": {
   "etag": "",
@@ -32,27 +32,27 @@
   "last_modified": ""
  },
  "https://qiita.com/tags/houdini/feed": {
-  "etag": "W/\"4f4b15f6d32881193b3dc77ca58fba2e\"",
+  "etag": "W/\"a1497842366b7015c74133d9f6741c77\"",
   "last_modified": ""
  },
  "https://zenn.dev/topics/houdini/feed": {
   "etag": "",
-  "last_modified": "Sat, 05 Dec 2026 16:40:22 GMT"
+  "last_modified": "Sun, 06 Dec 2026 23:40:58 GMT"
  },
  "https://api.github.com/repos/sideeffects/SideFXLabs/releases?per_page=8": {
-  "etag": "W/\"40cb72dcc8eed8627fe239c44cc7f4850ae353a1e31e7c80f37fb9772b57ac73\"",
+  "etag": "W/\"68e62d71ac32f74fd788bb7671f5d458c684bfed6b86d210ed3dc7478a12d8b8\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniEngineForUnreal/releases?per_page=10": {
-  "etag": "W/\"6d70ee4fe2af6e7ddf400896050bab7d312c6bb1f2b13486437e6e5006b60be3\"",
+  "etag": "W/\"933207026c6413af69c06713078d0f35c5b3335ddfe567e25d6bb8e6ad418805\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniEngineForUnity/releases?per_page=10": {
-  "etag": "W/\"87efb9533708d92b7a56156495f8fc212776041f7bfa3ca956bfc7eea052ccbd\"",
+  "etag": "W/\"dd8a2d7f3c91e54aa2a2eb2f578a9494f1f01d6ac7b1948fab1411a82d47d572\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniNiagara/releases?per_page=8": {
-  "etag": "W/\"727bdda5d557ce2228b485d9b1bfb6b87a6622c2276ffa14ac412c1d3228bf57\"",
+  "etag": "W/\"daffbec0abb670d9c2ef9bb5ac5ea45439dd9e0fc9add4a169d8c527848a512d\"",
   "last_modified": ""
  },
  "https://www.sidefx.com/forum/feeds/forum/10/": {
@@ -73,7 +73,7 @@
  },
  "https://www.sidefx.com/forum/feeds/forum/114/": {
   "etag": "",
-  "last_modified": "Sat, 05 Dec 2026 10:17:28 GMT"
+  "last_modified": "Sun, 06 Dec 2026 13:05:37 GMT"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCTzSJn2MxpIU4PHOp_vie0A": {
   "etag": "",
