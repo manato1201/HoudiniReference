@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T07:07:52Z",
+ "generated_at": "2026-12-09T05:51:14Z",
  "sources": [
   {
    "id": "sidefx-news",
@@ -10,7 +10,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "sidefx-forum",
@@ -20,7 +20,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "sidefx-changelog-22",
@@ -28,9 +28,9 @@
    "kind": "rss",
    "tab": "reference",
    "ok": true,
-   "fetched": 33,
+   "fetched": 29,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "sidefx-changelog-21",
@@ -38,9 +38,9 @@
    "kind": "rss",
    "tab": "reference",
    "ok": true,
-   "fetched": 4,
+   "fetched": 2,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "sidefx-forum-learning",
@@ -50,7 +50,7 @@
    "ok": true,
    "fetched": 8,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "sidefx-forum-solaris-karma",
@@ -60,7 +60,7 @@
    "ok": true,
    "fetched": 10,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "sidefx-forum-copernicus",
@@ -70,7 +70,7 @@
    "ok": true,
    "fetched": 7,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "sidefx-forum-ja",
@@ -80,7 +80,7 @@
    "ok": true,
    "fetched": 9,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "entagma-site",
@@ -90,7 +90,7 @@
    "ok": true,
    "fetched": 0,
    "not_modified": true,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "qiita-houdini",
@@ -100,7 +100,7 @@
    "ok": true,
    "fetched": 4,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "zenn-houdini",
@@ -110,16 +110,15 @@
    "ok": true,
    "fetched": 20,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "youtube-sidefx",
    "name": "Houdini (SideFX)",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -127,9 +126,8 @@
    "name": "Entagma",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -137,9 +135,8 @@
    "name": "Junichiro Horikawa",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -147,9 +144,8 @@
    "name": "Nine Between",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -157,9 +153,8 @@
    "name": "IndyZone",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -167,9 +162,8 @@
    "name": "USD VFXパイプライン解説と各種インタビュー",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -177,9 +171,8 @@
    "name": "Konstantin Magnus",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -187,9 +180,8 @@
    "name": "Rohan Dalvi",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -197,9 +189,8 @@
    "name": "Radu Cius",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -207,9 +198,8 @@
    "name": "CG Artist Academy",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -217,9 +207,8 @@
    "name": "Simon Houdini",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -227,9 +216,8 @@
    "name": "Tim van Helsdingen",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -237,9 +225,8 @@
    "name": "Adrien Lambert",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -247,9 +234,8 @@
    "name": "Mark Fancher",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-08T07:07:52Z"
   },
   {
@@ -260,7 +246,7 @@
    "ok": true,
    "fetched": 8,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "github-sideeffects-houdiniengineforunreal",
@@ -270,7 +256,7 @@
    "ok": true,
    "fetched": 10,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "github-sideeffects-houdiniengineforunity",
@@ -280,7 +266,7 @@
    "ok": true,
    "fetched": 0,
    "not_modified": true,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "github-sideeffects-houdininiagara",
@@ -290,7 +276,7 @@
    "ok": true,
    "fetched": 8,
    "not_modified": false,
-   "last_ok": "2026-12-08T07:07:52Z"
+   "last_ok": "2026-12-09T05:51:14Z"
   },
   {
    "id": "x",
@@ -301,6 +287,195 @@
   }
  ],
  "items": [
+  {
+   "id": "3f54bd48ff848485",
+   "tab": "reference",
+   "kind": "github",
+   "source_id": "github-sideeffects-sidefxlabs",
+   "source": "SideFX Labs",
+   "title": "SideFX Labs: 22.0.528",
+   "url": "https://github.com/sideeffects/SideFXLabs/releases/tag/22.0.528",
+   "published": "2026-12-09T05:01:05Z",
+   "excerpt": "",
+   "tags": [
+    "GitHub",
+    "Release notes",
+    "Labs",
+    "H22.0",
+    "Pre-release"
+   ],
+   "lang": "en",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
+  {
+   "id": "64b1c96d1857fbd2",
+   "tab": "tips",
+   "kind": "rss",
+   "source_id": "qiita-houdini",
+   "source": "Qiita #Houdini",
+   "title": "[Houdini] SOPで使っていたあのノード、COP・LOPでは何になる？",
+   "url": "https://qiita.com/maxima_hikky/items/4667bd43fa7c6485ebc4",
+   "published": "2026-12-08T22:10:13Z",
+   "excerpt": "はじめに ある程度SOPを扱えるようになった。 そこでCOPやLOPのコンテキストを触り始めると、どうもSOPで使っていた馴染みのノードが見当たらない。 名前が異なるだけで似たような処理ができるノードもあれば、別の方法で実現する必要がある処理もあります。 今回は、そんな...",
+   "tags": [
+    "Qiita",
+    "Copernicus"
+   ],
+   "lang": "ja",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
+  {
+   "id": "e145b280c19b0085",
+   "tab": "reference",
+   "kind": "rss",
+   "source_id": "sidefx-changelog-22",
+   "source": "SideFX 変更履歴 22.0",
+   "title": "22.0.528: Fixed some window focus issues wi...",
+   "url": "https://www.sidefx.com/changelog/entry/1010360300/",
+   "published": "2026-12-08T20:16:45Z",
+   "excerpt": "Fixed some window focus issues with the Ramp Generator.",
+   "tags": [
+    "Release notes",
+    "H22.0"
+   ],
+   "lang": "en",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
+  {
+   "id": "83dc70bb58f3335f",
+   "tab": "reference",
+   "kind": "rss",
+   "source_id": "sidefx-changelog-22",
+   "source": "SideFX 変更履歴 22.0",
+   "title": "22.0.528: Fix an issue where some button st...",
+   "url": "https://www.sidefx.com/changelog/entry/1010360301/",
+   "published": "2026-12-08T20:14:28Z",
+   "excerpt": "Fix an issue where some button strips inside multiparms did not keep their state when copy-pasted.",
+   "tags": [
+    "Release notes",
+    "H22.0"
+   ],
+   "lang": "en",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
+  {
+   "id": "073e92036e0c0d83",
+   "tab": "reference",
+   "kind": "rss",
+   "source_id": "sidefx-changelog-22",
+   "source": "SideFX 変更履歴 22.0",
+   "title": "22.0.528: In the color editor, change color...",
+   "url": "https://www.sidefx.com/changelog/entry/1010360302/",
+   "published": "2026-12-08T20:10:23Z",
+   "excerpt": "In the color editor, change color palettes to have fixed numbers of columns.",
+   "tags": [
+    "Release notes",
+    "H22.0"
+   ],
+   "lang": "en",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
+  {
+   "id": "b19e893bb1b9fb1f",
+   "tab": "news",
+   "kind": "rss",
+   "source_id": "sidefx-news",
+   "source": "SideFX ニュース",
+   "title": "Seasons Greetings from SideFX - office closed Dec.25-Jan.3",
+   "url": "https://www.sidefx.com/forum/post/465199/",
+   "published": "2026-12-08T16:42:23Z",
+   "excerpt": "Hidey ho! We just wanted to give you a heads up that our office will be closed from Dec.25th-Jan.3rd. We'll be back in action on Jan.4th. We wish you all the best of the holiday season!",
+   "tags": [
+    "SideFX"
+   ],
+   "lang": "en",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
+  {
+   "id": "50b03b498345391b",
+   "tab": "reference",
+   "kind": "rss",
+   "source_id": "sidefx-changelog-22",
+   "source": "SideFX 変更履歴 22.0",
+   "title": "22.0.528: Backported a missed commit file f...",
+   "url": "https://www.sidefx.com/changelog/entry/1010360303/",
+   "published": "2026-12-08T16:13:58Z",
+   "excerpt": "Backported a missed commit file for Paint Instances fix (upstream instances scaling incorrectly)",
+   "tags": [
+    "Release notes",
+    "H22.0"
+   ],
+   "lang": "en",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
+  {
+   "id": "11b966506df9c5be",
+   "tab": "reference",
+   "kind": "rss",
+   "source_id": "sidefx-changelog-22",
+   "source": "SideFX 変更履歴 22.0",
+   "title": "22.0.528: Fixed a bug which could cause a c...",
+   "url": "https://www.sidefx.com/changelog/entry/1010360304/",
+   "published": "2026-12-08T15:55:44Z",
+   "excerpt": "Fixed a bug which could cause a crash when ports with unresolved types are connected.",
+   "tags": [
+    "Release notes",
+    "H22.0"
+   ],
+   "lang": "en",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
+  {
+   "id": "4427560793067eef",
+   "tab": "tips",
+   "kind": "rss",
+   "source_id": "qiita-houdini",
+   "source": "Qiita #Houdini",
+   "title": "Unity・Houdini・Blenderで1つのOpenUSD Stageを往復編集する",
+   "url": "https://qiita.com/natane/items/466e0999a8b70b5dab61",
+   "published": "2026-12-08T15:22:11Z",
+   "excerpt": "はじめに 本記事は、「QualiArts Advent Calendar 2026」の９日目の記事になります。 Houdiniで作ったアーチをUnityに5基並べた回廊を、Blenderでも光を当てて見ています。 そこで、Unityで決めた置き場所のまま、Houdiniで...",
+   "tags": [
+    "Qiita",
+    "Unity"
+   ],
+   "lang": "ja",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
+  {
+   "id": "5ac8187fc40ba792",
+   "tab": "tips",
+   "kind": "rss",
+   "source_id": "qiita-houdini",
+   "source": "Qiita #Houdini",
+   "title": "【Houdini】Vellumクロスの基本と「Pin to Target」でつまずいた話",
+   "url": "https://qiita.com/chironamo/items/a81d908ceff40e34fb9c",
+   "published": "2026-12-08T14:32:47Z",
+   "excerpt": "Project Vella について 『Project Vella』はVellumクロスシミュレーションを勉強するために取り組んだ自主制作作品です。これからVellumを触る方の参考になるようプロジェクトファイルを無料配布しています。 ※ArtStationのストア機能...",
+   "tags": [
+    "Qiita",
+    "Vellum",
+    "Simulation"
+   ],
+   "lang": "ja",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
+  {
+   "id": "c58bd2261269122c",
+   "tab": "tips",
+   "kind": "rss",
+   "source_id": "sidefx-forum",
+   "source": "SideFX フォーラム",
+   "title": "Kiosk Library – Local 3D Asset & PBR Manager for Houdini",
+   "url": "https://www.sidefx.com/forum/topic/105348/",
+   "published": "2026-12-08T13:01:00Z",
+   "excerpt": "Hey everyone, I’m Fabian, a 3D artist and developer. I’m reaching out to share Kiosk Library, a free, local 3D asset manager I built to help artists turn scattered folders of models, PBR textures, an…",
+   "tags": [
+    "Forum"
+   ],
+   "lang": "en",
+   "first_seen": "2026-12-09T05:51:14Z"
+  },
   {
    "id": "26487a9f561663b5",
    "tab": "reference",
@@ -2100,26 +2275,6 @@
    "lang": "ja",
    "first_seen": "2026-11-28T03:20:22Z",
    "views": 540
-  },
-  {
-   "id": "aa4621793d576a86",
-   "tab": "reference",
-   "kind": "github",
-   "source_id": "github-sideeffects-sidefxlabs",
-   "source": "SideFX Labs",
-   "title": "SideFX Labs: 22.0.516",
-   "url": "https://github.com/sideeffects/SideFXLabs/releases/tag/22.0.516",
-   "published": "2026-11-27T05:01:05Z",
-   "excerpt": "",
-   "tags": [
-    "GitHub",
-    "Release notes",
-    "Labs",
-    "H22.0",
-    "Pre-release"
-   ],
-   "lang": "en",
-   "first_seen": "2026-11-28T03:20:22Z"
   },
   {
    "id": "3c03b93efbecad39",
