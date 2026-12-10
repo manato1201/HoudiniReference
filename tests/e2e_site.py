@@ -385,7 +385,12 @@ with sync_playwright() as pw:
     check("c4: old ①〜⑥ sections removed", pn.locator("#nodes-panel .nsec-h").count() == 0)
     check("c4: ITEM has back / prev / next / fav / title / what", all(pn.locator(f"#nodes-panel .np-item {s_}").count() == 1 for s_ in ("button:has-text(\"一覧へ\")", ".nd-prev", ".nd-next", ".fav", "#ndetail-title", ".nd-what")) and pn.inner_text("#ndetail-title") == "Scatter")
     check("c4: SPEC rows + param chips", pn.locator("#nodes-panel .np-spec .nd-meta > div").count() == 5 and pn.locator("#nodes-panel .np-spec .nchips li").all_inner_texts() == [x["name"] for x in sc["params"]])
-    check("c4: NOTES = 見るポイント only (no empty caution card)", pn.locator("#nodes-panel .np-notes .nd-card").count() == 1 and pn.locator("#nodes-panel .nd-card--caution").count() == 0 and pn.locator("#nodes-panel .np-notes li").count() == len(sc["example_points"]))
+    check("c4: NOTES = 見るポイント + 使うときの注意", pn.locator("#nodes-panel .np-notes .nd-card").count() == 2 and pn.locator("#nodes-panel .nd-card--look li").count() == len(sc["example_points"]) and pn.locator("#nodes-panel .nd-card--caution li").all_inner_texts() == sc["cautions"])
+    plain = next((x for x in nn if not x.get("cautions")), None)  # cautions は任意。無いノードがあるときだけ確かめる
+    if plain:
+        pn.goto(BASE + "#nodes/" + plain["id"]); pn.wait_for_selector("#nodes-panel .ndetail")
+        check("c4: no cautions -> 見るポイント only (no empty caution card)", pn.locator("#nodes-panel .np-notes .nd-card").count() == 1 and pn.locator("#nodes-panel .nd-card--caution").count() == 0)
+    pn.goto(BASE + "#nodes/scatter"); pn.wait_for_selector("#nodes-panel .ndetail")
     check("c4: no empty panels", pn.locator("#nodes-panel .np").evaluate_all("els => els.every(e => e.children.length > 1)"))
     svgs = pn.locator("#nodes-panel .np-tips svg.chain")
     check("c4: TIPS numbered, chain SVG per combo, boxes = chain length", pn.locator("#nodes-panel .ntip-n").count() == len(sc["combos"]) and svgs.count() == len(sc["combos"]) and all(svgs.nth(i).locator("rect").count() == len(sc["combos"][i]["chain"]) for i in range(svgs.count())))

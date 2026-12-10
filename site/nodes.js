@@ -331,13 +331,22 @@
 
   function notesPanel(n) {
     var look = strList(n.example_points);
-    if (!look.length) return null;   // 「使うときの注意」はデータが無いので出さない(段階 B で足す)
+    var caution = strList(n.cautions);   // 無いノードは見るポイントだけを出す
+    if (!look.length && !caution.length) return null;
     var p = panel("np-notes", "NOTES", "見る所と注意");
     var cards = el("div", "nd-cards");
-    var c1 = el("section", "nd-card nd-card--look");
-    c1.appendChild(el("h3", "mono", "見るポイント"));
-    c1.appendChild(bullets(look));
-    cards.appendChild(c1);
+    if (look.length) {
+      var c1 = el("section", "nd-card nd-card--look");
+      c1.appendChild(el("h3", "mono", "見るポイント"));
+      c1.appendChild(bullets(look));
+      cards.appendChild(c1);
+    }
+    if (caution.length) {
+      var c2 = el("section", "nd-card nd-card--caution");
+      c2.appendChild(el("h3", "mono", "使うときの注意"));
+      c2.appendChild(bullets(caution));
+      cards.appendChild(c2);
+    }
     p.appendChild(cards);
     return p;
   }

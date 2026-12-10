@@ -62,6 +62,16 @@ class NodesJsonTests(unittest.TestCase):
                 for s in n[k]:
                     self.assertTrue(nonempty(s), f"{n['id']}: {k} に空の文字列")
 
+    def test_cautions_optional_and_short(self):
+        for n in self.nodes:
+            if "cautions" not in n:
+                continue
+            self.assertIsInstance(n["cautions"], list, n["id"])
+            self.assertIn(len(n["cautions"]), (2, 3), f"{n['id']}: cautions は 2〜3 件")
+            for s in n["cautions"]:
+                self.assertTrue(nonempty(s), f"{n['id']}: cautions に空の文字列")
+                self.assertLessEqual(len(s), 80, f"{n['id']}: cautions は 80 字以内")
+
     def test_combos(self):
         for n in self.nodes:
             self.assertIsInstance(n["combos"], list)
