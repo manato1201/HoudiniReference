@@ -227,6 +227,13 @@ input[type="search"]:focus-visible, select:focus-visible { border-color: var(--a
 @media (min-width: 900px) { .nodes-panel { grid-template-columns: 240px minmax(0, 1fr); align-items: start; } .n-side { position: sticky; top: var(--s4); padding-right: var(--s1); } .n-side.is-tall { position: static; } }
 /* 絞り込みの列は、中に別のスクロールを作らない(下の項目が見切れるため)。画面より背が高いときは追従をやめてページと一緒に流す(nodes.js の fitSide) */
 .nodes-panel[hidden] { display: none; }
+.updates-panel { padding-top: var(--s4); max-width: 760px; }
+.updates-panel[hidden] { display: none; }
+.updates-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--s3); }
+.update-card { background: var(--h-low); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--s3) var(--s4); }
+.update-date { display: block; font-size: var(--fs-1); color: var(--h-primary); letter-spacing: .04em; margin-bottom: var(--s1); }
+.update-title { margin: 0 0 var(--s1); font-size: var(--fs-2); line-height: 1.5; }
+.update-desc { margin: 0; font-size: var(--fs-1); line-height: 1.75; color: var(--muted, var(--text)); }
 .n-side { display: flex; flex-direction: column; gap: var(--s4); min-width: 0; }
 .n-h { margin: 0 0 var(--s2); font-size: var(--fs-0); font-weight: 600; letter-spacing: .02em; color: var(--h-label); }
 .nf-list { display: flex; flex-wrap: wrap; gap: var(--s2); }

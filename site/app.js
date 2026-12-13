@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var TABS = ["news", "tips", "reference", "nodes"];
+  var TABS = ["news", "tips", "reference", "nodes", "updates"];
   var X_NOTE = "X の投稿は削除・変更されることがあります。元の投稿で確認してください。";
   var KIND_LABEL = { rss: "Web", youtube: "YouTube", github: "GitHub", x: "X" };
   var LANG_LABEL = { ja: "JA", en: "EN" };
@@ -68,7 +68,7 @@
   }
   function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
 
-  /* URL ハッシュ: #news / #tips / #reference / #nodes / #nodes/<ノード id> */
+  /* URL ハッシュ: #news / #tips / #reference / #nodes / #nodes/<ノード id> / #updates */
   function hashParts() {
     var parts = location.hash.slice(1).split("/");
     return { tab: parts[0], id: /^[a-z0-9_-]+$/.test(parts[1] || "") ? parts[1] : "" };
@@ -382,6 +382,25 @@
     }
   }
 
+  /* 更新情報タブ: updates.js の履歴を新しい順に並べる(自分で書いた静的データなので fetch はしない) */
+  function siteUpdates() { return Array.isArray(window.HR_UPDATES) ? window.HR_UPDATES : []; }
+  function renderUpdates() {
+    var panel = $("updates-panel"), list = siteUpdates();
+    clear(panel);
+    var ul = el("ul", "updates-list");
+    list.forEach(function (u) {
+      if (!u || typeof u.title !== "string") return;
+      var li = el("li", "update-card");
+      var t = el("time", "update-date", u.date || ""); t.setAttribute("datetime", u.date || "");
+      li.appendChild(t);
+      li.appendChild(el("h3", "update-title", u.title));
+      li.appendChild(el("p", "update-desc", u.description || ""));
+      ul.appendChild(li);
+    });
+    if (!ul.firstChild) panel.appendChild(el("div", "empty")).appendChild(el("strong", null, "まだ更新履歴がありません"));
+    else panel.appendChild(ul);
+  }
+
   function renderNodes() {
     var panel = $("nodes-panel");
     if (!state.loaded) return;
@@ -419,14 +438,16 @@
       var b = $("tab-" + t);
       b.setAttribute("aria-selected", t === state.tab ? "true" : "false");
       b.tabIndex = t === state.tab ? 0 : -1;
-      var n = t === "nodes" ? state.nodes.length : state.items.filter(function (i) { return i.tab === t; }).length;
-      var ok = t === "nodes" ? !state.nodesFailed : !state.failed;
+      var n = t === "nodes" ? state.nodes.length : t === "updates" ? siteUpdates().length : state.items.filter(function (i) { return i.tab === t; }).length;
+      var ok = t === "nodes" ? !state.nodesFailed : t === "updates" ? true : !state.failed;
       document.querySelector('[data-count="' + t + '"]').textContent = state.loaded && ok ? String(n) : "";
     });
-    var isNodes = state.tab === "nodes";
-    ["filters", "refs", "status", "list", "empty"].forEach(function (id) { if (isNodes) $(id).hidden = true; });
-    $("filters").hidden = isNodes;
+    var isNodes = state.tab === "nodes", isUpdates = state.tab === "updates", isPanel = isNodes || isUpdates;
+    ["filters", "refs", "status", "list", "empty"].forEach(function (id) { if (isPanel) $(id).hidden = true; });
+    $("filters").hidden = isPanel;
     $("nodes-panel").hidden = !isNodes;
+    $("updates-panel").hidden = !isUpdates;
+    if (isUpdates) { renderUpdates(); return; }
     if (isNodes) { renderNodes(); return; }
     $("status").hidden = false; $("list").hidden = false;
     $("list").setAttribute("aria-labelledby", "tab-" + state.tab);

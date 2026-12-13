@@ -44,6 +44,7 @@
     <button role="tab" id="tab-tips" data-tab="tips" aria-controls="list" aria-selected="false">Tips <span class="count" data-count="tips"></span></button>
     <button role="tab" id="tab-reference" data-tab="reference" aria-controls="list" aria-selected="false">リファレンス <span class="count" data-count="reference"></span></button>
     <button role="tab" id="tab-nodes" data-tab="nodes" aria-controls="nodes-panel" aria-selected="false">ノード <span class="count" data-count="nodes"></span></button>
+    <button role="tab" id="tab-updates" data-tab="updates" aria-controls="updates-panel" aria-selected="false">更新情報 <span class="count" data-count="updates"></span></button>
   </div>
 
   <form class="toolbar" id="filters" role="search" onsubmit="return false">
@@ -83,6 +84,7 @@
   <div id="empty" class="empty" hidden></div>
 
   <section id="nodes-panel" class="nodes-panel" role="tabpanel" aria-labelledby="tab-nodes" hidden></section>
+  <section id="updates-panel" class="updates-panel" role="tabpanel" aria-labelledby="tab-updates" hidden></section>
 </main>
 
 <footer class="wrap foot">
@@ -111,6 +113,7 @@
   </div>
 </dialog>
 <script src="nodes.js"></script>
+<script src="updates.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
