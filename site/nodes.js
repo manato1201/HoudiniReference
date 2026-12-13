@@ -5,7 +5,7 @@
 
   var SVG_NS = "http://www.w3.org/2000/svg";
   var CONTEXT_ORDER = ["SOP", "VOP", "LOP", "DOP", "COP", "CHOP", "OBJ", "ROP", "TOP"];
-  /* カテゴリの並び(80 件・19 カテゴリでも探しやすいよう、作る→変える→属性→シミュレーション→入出力…の流れ)。ここに無いカテゴリは末尾に五十音順 */
+  /* カテゴリの並び(300 件超・19 カテゴリでも探しやすいよう、作る→変える→属性→シミュレーション→入出力…の流れ)。ここに無いカテゴリは末尾に五十音順 */
   var CATEGORY_ORDER = ["生成", "配置・コピー", "変形", "モデリング", "曲線", "選択・削除", "統合", "VEX・アトリビュート", "ボリューム(VDB)", "シミュレーション",
                         "リギング(KineFX)", "APEX", "入出力・管理", "USD 連携", "マテリアル", "レンダリング", "画像処理", "TOP・自動化", "チャンネル"];
 
@@ -67,15 +67,17 @@
   }
 
   /* ---- 画面 ---- */
-  var S = { nodes: [], ctx: "", cat: "", q: "", id: "", root: null, onChange: null, rows: [], fav: null };
+  var S = { nodes: [], ctx: "", cat: "", q: "", ver: "", id: "", root: null, onChange: null, rows: [], fav: null };
 
   function filtered() {
     var terms = S.q.toLowerCase().split(/\s+/).filter(Boolean);
     return S.nodes.filter(function (n) {
       if (S.ctx && n.context !== S.ctx) return false;
       if (S.cat && n.category !== S.cat) return false;
+      if (S.ver === "ok" && !n.verified) return false;
+      if (S.ver === "unv" && n.verified) return false;
       if (!terms.length) return true;
-      var h = [n.name, n.type, n.context, n.category, n.what, n.how].concat(strList(n.use_cases)).join(" ").toLowerCase();
+      var h = [n.name, n.type, n.context, n.category, n.what, n.how].concat(strList(n.use_cases), strList(n.example_points), strList(n.cautions), paramsOf(n).map(function (x) { return x.name + " " + str(x.note); })).join(" ").toLowerCase();
       return terms.every(function (t) { return h.indexOf(t) >= 0; });
     });
   }
@@ -135,6 +137,17 @@
       l2.appendChild(filterButton(c, catCounts[c], S.cat === c, function () { S.cat = S.cat === c ? "" : c; S.id = ""; renderPanel(); sync(); }));
     });
     g2.appendChild(l2); side.appendChild(g2);
+
+    /* 確認状態(Houdini 実機で名前・パラメータを照合したか)。未確認が増えても探し分けられるように */
+    var verBase = S.nodes.filter(function (n) { return (!S.ctx || n.context === S.ctx) && (!S.cat || n.category === S.cat); });
+    var okN = verBase.filter(function (n) { return n.verified; }).length;
+    var g3 = el("div", "n-group");
+    g3.appendChild(el("h2", "n-h", "確認状態"));
+    var l3 = el("div", "nf-list");
+    l3.appendChild(filterButton("すべて", verBase.length, !S.ver, function () { S.ver = ""; S.id = ""; renderPanel(); sync(); }));
+    l3.appendChild(filterButton("確認済み", okN, S.ver === "ok", function () { S.ver = S.ver === "ok" ? "" : "ok"; S.id = ""; renderPanel(); sync(); }));
+    l3.appendChild(filterButton("未確認", verBase.length - okN, S.ver === "unv", function () { S.ver = S.ver === "unv" ? "" : "unv"; S.id = ""; renderPanel(); sync(); }));
+    g3.appendChild(l3); side.appendChild(g3);
     window.requestAnimationFrame(function () { fitSide(side); });
     return side;
   }
@@ -177,7 +190,7 @@
       box.appendChild(el("span", null, "検索語や絞り込みを変えてみてください。"));
       var b = el("button", "btn", "絞り込みを解除");
       b.type = "button";
-      b.addEventListener("click", function () { S.q = ""; S.ctx = ""; S.cat = ""; renderPanel(); sync(); });
+      b.addEventListener("click", function () { S.q = ""; S.ctx = ""; S.cat = ""; S.ver = ""; renderPanel(); sync(); });
       box.appendChild(el("div")).appendChild(b);
       main.appendChild(box);
       return;

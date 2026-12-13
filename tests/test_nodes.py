@@ -28,8 +28,8 @@ class NodesJsonTests(unittest.TestCase):
         self.doc = load()
         self.nodes = self.doc["nodes"]
 
-    def test_has_at_least_80_nodes(self):
-        self.assertGreaterEqual(len(self.nodes), 80)
+    def test_has_at_least_300_nodes(self):
+        self.assertGreaterEqual(len(self.nodes), 300)
 
     def test_required_keys_and_nonempty_strings(self):
         for n in self.nodes:
