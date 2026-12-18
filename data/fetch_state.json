@@ -5,15 +5,15 @@
  },
  "https://www.sidefx.com/forum/feeds/topics/": {
   "etag": "",
-  "last_modified": "Wed, 16 Dec 2026 14:57:28 GMT"
+  "last_modified": "Thu, 17 Dec 2026 18:35:18 GMT"
  },
  "https://www.sidefx.com/changelog/rss/22_0/": {
   "etag": "",
-  "last_modified": "Wed, 16 Dec 2026 01:35:17 GMT"
+  "last_modified": "Thu, 17 Dec 2026 03:07:52 GMT"
  },
  "https://www.sidefx.com/changelog/rss/21_0/": {
   "etag": "",
-  "last_modified": "Tue, 15 Dec 2026 19:46:58 GMT"
+  "last_modified": "Wed, 16 Dec 2026 21:14:10 GMT"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCegWLyW4CYzph4dYW-gYy0g": {
   "etag": "",
@@ -32,27 +32,27 @@
   "last_modified": ""
  },
  "https://qiita.com/tags/houdini/feed": {
-  "etag": "W/\"eed67355b1d9c9bae79ac53afc358aea\"",
+  "etag": "W/\"bf8f09e73fb96dfec2d0bad44287b555\"",
   "last_modified": ""
  },
  "https://zenn.dev/topics/houdini/feed": {
   "etag": "",
-  "last_modified": "Thu, 17 Dec 2026 01:47:36 GMT"
+  "last_modified": "Fri, 18 Dec 2026 00:39:12 GMT"
  },
  "https://api.github.com/repos/sideeffects/SideFXLabs/releases?per_page=8": {
-  "etag": "W/\"127931d593d0348dcd61e64501b9072c7600de49dc581f27b023d9e72204454d\"",
+  "etag": "W/\"ff03aadf1a611dfed262093b87684e2406471e93e723414267090c293db2dfa5\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniEngineForUnreal/releases?per_page=10": {
-  "etag": "W/\"59d6479e9a1922148d562e2e91528ad94ef5dc3f259deeacada32e49640a14ee\"",
+  "etag": "W/\"1592180c3142eb145cbc1c182c38ecafc9106ae5bc06e3809b7e17c1443fb520\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniEngineForUnity/releases?per_page=10": {
-  "etag": "W/\"a0bcb31ae7163a6faa3141f4d6ad0688c7a1f07f693efdefafad61be00b4c28e\"",
+  "etag": "W/\"497c737cbc0aafc199452c9028bc2649e67bb8452e55f282249b28caab5b3934\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniNiagara/releases?per_page=8": {
-  "etag": "W/\"de8089ebcce13e065c374ee03f7111fd9fdb0fecda9ab570ce5e09a99f7438c7\"",
+  "etag": "W/\"fabb80accf5d45e2b1fab17e3db37da1857d507c29460df5d54db4e544957bb6\"",
   "last_modified": ""
  },
  "https://www.sidefx.com/forum/feeds/forum/10/": {
@@ -73,7 +73,7 @@
  },
  "https://www.sidefx.com/forum/feeds/forum/114/": {
   "etag": "",
-  "last_modified": "Wed, 16 Dec 2026 20:21:07 GMT"
+  "last_modified": "Thu, 17 Dec 2026 18:20:49 GMT"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCTzSJn2MxpIU4PHOp_vie0A": {
   "etag": "",
