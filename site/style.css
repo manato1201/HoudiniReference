@@ -102,11 +102,14 @@ main { padding-block: var(--s5) var(--s6); }
 .tabs button[aria-selected="true"] { color: var(--text); background: var(--h-highest); box-shadow: inset 0 2px 0 var(--h-primary); }
 .count { font: var(--fs-0) var(--mono); color: var(--muted); margin-left: var(--s1); }
 /* 前回開いたときより後に増えた分(タブの「+n」と項目の NEW)。意味は文字が持つので色だけに頼らない */
-.newcount { font: 700 var(--fs-0) var(--mono); color: var(--accent); margin-left: var(--s1); }
+.newcount { font: 700 var(--fs-0) var(--mono); color: var(--accent); margin-left: var(--s1); display: inline-block; animation: new-pop .5s ease both; }
+/* カードは、触れた(フォーカスした)ときに枠が黄に締まる */
+.card { transition: border-color .18s ease; }
+.card:hover, .card:focus-within { border-color: var(--accent); }
 .newcount:empty { display: none; }
 .new-badge { font-weight: 700; font-size: 0.75rem; letter-spacing: .06em; color: var(--accent); border: 1.5px solid currentColor; border-radius: 6px; padding: 0 6px; line-height: 1.5; animation: new-pop .5s ease both; }
 @keyframes new-pop { from { transform: scale(1.5); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .new-badge { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .new-badge, .newcount { animation: none; } .card { transition: none; } }
 
 /* ツールバー */
 /* 絞り込み: 1 つのペイン(パラメータエディタ) */
@@ -135,6 +138,16 @@ input[type="search"]:focus-visible, select:focus-visible { border-color: var(--a
 .sub { font-size: var(--fs-2); margin: var(--s5) 0 var(--s2); }
 
 /* 一覧(グリッド/リスト切替) */
+/* 適用中の条件: 件数と、外せるチップ(絞り込みペインを開き直さなくても分かる) */
+.activebar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); margin: 0 0 var(--s3); }
+.activebar[hidden] { display: none; }
+.ab-count { font: 700 var(--fs-0) var(--mono); color: var(--accent); }
+.chip { font: inherit; font-size: var(--fs-0); color: var(--text); background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px; padding: 2px var(--s3); min-height: 32px; cursor: pointer; }
+.chip:hover { border-color: var(--accent); }
+.chip-all { background: none; color: var(--muted); }
+/* 題名先行のリスト行: 動画以外はサムネ枠を畳む */
+.list.view-list .card.nothumb .thumb { display: none; }
+.list.view-list .card.nothumb .card-body { padding-block: var(--s3); }
 .status { color: var(--muted); font-size: var(--fs-0); margin: 0 0 var(--s3); min-height: 1.4em; }
 .list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s3); grid-template-columns: 1fr; }
 @media (min-width: 640px) { .list.view-grid { grid-template-columns: 1fr 1fr; } }

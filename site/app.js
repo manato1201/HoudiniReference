@@ -195,7 +195,7 @@
   }
 
   function card(i) {
-    var li = el("li", "card");
+    var li = el("li", "card" + (i.kind === "youtube" ? "" : " nothumb"));   /* 動画でない項目は、リスト表示でサムネ枠を畳む(題名で走査できるように) */
     var canPreview = !!embedUrl(i);
     li.appendChild(thumb(i, canPreview ? true : null));
     var body = el("div", "card-body");
@@ -507,7 +507,7 @@
     var list = $("list");
     clear(list);
     list.className = "list view-" + state.view + (intro ? " intro" : "");
-    if (state.failed) { emptyState("failed"); $("status").textContent = ""; return; }
+    if (state.failed) { emptyState("failed"); $("status").textContent = ""; $("activebar").hidden = true; return; }
     if (!state.items.length) { emptyState("nodata"); $("status").textContent = ""; return; }
 
     var rows = filtered();
@@ -520,6 +520,37 @@
       (state.tab === "reference" ? " — リリースノートの新着" : "") +
       (state.sort === "popular" ? " — 再生数の多い順(再生数のない項目は後ろ)" : "");
     emptyState(rows.length ? null : "none");
+    renderActive(rows.length, total);
+  }
+
+  /* ---- 適用中の条件(件数と、外せるチップ) ---- */
+  function activeChips() {
+    var chips = [];
+    if (state.q.trim()) chips.push({ label: "検索: " + state.q.trim(), clear: function () { state.q = ""; $("q").value = ""; } });
+    if (state.kind) chips.push({ label: "種別: " + (KIND_LABEL[state.kind] || state.kind), clear: function () { state.kind = ""; } });
+    if (state.lang) chips.push({ label: "言語: " + (LANG_LABEL[state.lang] || state.lang), clear: function () { state.lang = ""; } });
+    if (state.source) chips.push({ label: "出典: " + state.source, clear: function () { state.source = ""; } });
+    if (state.period) chips.push({ label: "期間: " + state.period + " 日", clear: function () { state.period = 0; $("period").value = "0"; } });
+    if (state.favOnly) chips.push({ label: "お気に入りのみ", clear: function () { state.favOnly = false; } });
+    return chips;
+  }
+  function renderActive(resultCount, total) {
+    var bar = $("activebar"), chips = activeChips();
+    clear(bar);
+    if (!chips.length) { bar.hidden = true; return; }
+    bar.hidden = false;
+    bar.appendChild(el("span", "ab-count", "適用中 " + chips.length + " 件 ・ 結果 " + resultCount + " / " + total + " 件"));
+    chips.forEach(function (c) {
+      var b = el("button", "chip", c.label + " ×");
+      b.type = "button";
+      b.setAttribute("aria-label", c.label + " を外す");
+      b.addEventListener("click", function () { c.clear(); render(false); });
+      bar.appendChild(b);
+    });
+    var all = el("button", "chip chip-all", "すべて外す");
+    all.type = "button";
+    all.addEventListener("click", resetFilters);
+    bar.appendChild(all);
   }
 
   function resetFilters() {
