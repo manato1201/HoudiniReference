@@ -101,6 +101,12 @@ main { padding-block: var(--s5) var(--s6); }
 .tabs button:hover { color: var(--text); }
 .tabs button[aria-selected="true"] { color: var(--text); background: var(--h-highest); box-shadow: inset 0 2px 0 var(--h-primary); }
 .count { font: var(--fs-0) var(--mono); color: var(--muted); margin-left: var(--s1); }
+/* 前回開いたときより後に増えた分(タブの「+n」と項目の NEW)。意味は文字が持つので色だけに頼らない */
+.newcount { font: 700 var(--fs-0) var(--mono); color: var(--accent); margin-left: var(--s1); }
+.newcount:empty { display: none; }
+.new-badge { font-weight: 700; font-size: 0.75rem; letter-spacing: .06em; color: var(--accent); border: 1.5px solid currentColor; border-radius: 6px; padding: 0 6px; line-height: 1.5; animation: new-pop .5s ease both; }
+@keyframes new-pop { from { transform: scale(1.5); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .new-badge { animation: none; } }
 
 /* ツールバー */
 /* 絞り込み: 1 つのペイン(パラメータエディタ) */

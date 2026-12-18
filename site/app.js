@@ -15,12 +15,12 @@
     { name: "色彩図鑑", desc: "色と図形の図鑑・色彩検定の対策", url: "https://color-encyclopedia.vercel.app" },
     { name: "シェーダー・3Dモーション図鑑", desc: "シェーダーと 3D の動きを、動くデモと 4 つの作り方で引く", url: "https://shader-motion-encyclopedia.pages.dev" }
   ];
-  var FAV_KEY = "hr.fav", THEME_KEY = "hr.theme", VIEW_KEY = "hr.view";
+  var FAV_KEY = "hr.fav", THEME_KEY = "hr.theme", VIEW_KEY = "hr.view", SEEN_KEY = "hr.seen", BASE_KEY = "hr.seenbase";
   var YT_ID = /^yt:([A-Za-z0-9_-]{11})$/;   /* 動画 ID はこの形のものだけ(サムネ・埋め込みの URL に入れてよい) */
 
   var state = { items: [], sources: [], refs: null, generated: null, loaded: false, failed: false, nodes: [], nodesFailed: false, nodesMounted: false, nodeId: "",
                 tab: "news", q: "", kind: "", lang: "", source: "", period: 0, favOnly: false, favs: {},
-                sort: "new", view: "grid" };
+                sort: "new", view: "grid", base: "" };
   var preview = { list: [], idx: -1, opener: null };
   var $ = function (id) { return document.getElementById(id); };
 
@@ -32,6 +32,19 @@
     try { obj = raw ? JSON.parse(raw) : {}; } catch (e) { obj = {}; }
     state.favs = (obj && typeof obj === "object" && !Array.isArray(obj)) ? obj : {};
   }
+  /* ---- 新着(前回開いたときより後に増えた項目) ----
+     基準の時刻は、このタブを開いている間は変えない(再読み込みで NEW が消えないように)。初めて開いたときは基準が無く、NEW は出さない。 */
+  function initBase() {
+    var base = null;
+    try { base = window.sessionStorage.getItem(BASE_KEY); } catch (e) { base = null; }
+    if (base === null) {
+      base = lsGet(SEEN_KEY) || "";
+      try { window.sessionStorage.setItem(BASE_KEY, base); } catch (e) { /* 保存できなくても動く */ }
+    }
+    state.base = base;
+    lsSet(SEEN_KEY, new Date().toISOString());
+  }
+  function isNew(i) { return !!state.base && typeof i.first_seen === "string" && i.first_seen > state.base; }
   function saveFavs() { lsSet(FAV_KEY, JSON.stringify(state.favs)); }
 
   /* ---- テーマ ---- */
@@ -195,6 +208,7 @@
     if (d) { var t = el("time", "mono", d); t.setAttribute("datetime", i.published); meta.appendChild(t); }
     var v = viewsOf(i);
     if (v !== null) { var vs = el("span", "views mono", fmtViews(v)); vs.title = v.toLocaleString("en-US") + " 回視聴"; meta.appendChild(vs); }
+    if (isNew(i)) { var nw = el("span", "new-badge", "NEW"); nw.title = "前回開いたときより後に増えた項目"; meta.appendChild(nw); }
     body.appendChild(meta);
 
     var href = safeHref(i.url);
@@ -441,6 +455,11 @@
       var n = t === "nodes" ? state.nodes.length : t === "updates" ? siteUpdates().length : state.items.filter(function (i) { return i.tab === t; }).length;
       var ok = t === "nodes" ? !state.nodesFailed : t === "updates" ? true : !state.failed;
       document.querySelector('[data-count="' + t + '"]').textContent = state.loaded && ok ? String(n) : "";
+      var nn = t === "nodes" || t === "updates" ? 0 : state.items.filter(function (i) { return i.tab === t && isNew(i); }).length;
+      var nb = b.querySelector(".newcount");
+      if (!nb) { nb = el("span", "newcount"); b.appendChild(nb); }
+      nb.textContent = state.loaded && ok && nn > 0 ? "+" + nn : "";
+      nb.title = nn > 0 ? "前回開いたときより後に " + nn + " 件増えました" : "";
     });
     var isNodes = state.tab === "nodes", isUpdates = state.tab === "updates", isPanel = isNodes || isUpdates;
     ["filters", "refs", "status", "list", "empty"].forEach(function (id) { if (isPanel) $(id).hidden = true; });
@@ -660,6 +679,7 @@
     var h = hashParts();
     state.tab = TABS.indexOf(h.tab) >= 0 ? h.tab : "news";
     state.nodeId = state.tab === "nodes" ? h.id : "";
+    initBase();
     load().then(function () {
       renderHeader(); renderHealth();
       render(true);
