@@ -3909,7 +3909,12 @@
    ],
    "before_after": {
     "before": "面には形の情報(位置と面のつながり)しかなく、面の大きさの値は持たない。",
-    "after": "Measure を通すと、面ごとの面積が area 属性として付き、後続のノードから使える。"
+    "after": "Measure を通すと、面ごとの面積が area 属性として付き、後続のノードから使える。",
+    "image": {
+     "before": "img/nodes/measure-before.svg",
+     "after": "img/nodes/measure-after.svg",
+     "alt": "面ごとの面積で色分けした格子"
+    }
    },
    "params": [
     {
@@ -6172,7 +6177,12 @@
    ],
    "before_after": {
     "before": "Size が 1×1×1 の、面の分割がない直方体。",
-    "after": "Use Divisions を入れて Divisions を増やすと、各面が格子状に割れる。大きさはそのまま。"
+    "after": "Use Divisions を入れて Divisions を増やすと、各面が格子状に割れる。大きさはそのまま。",
+    "image": {
+     "before": "img/nodes/box-before.svg",
+     "after": "img/nodes/box-after.svg",
+     "alt": "分割のない箱が、各面を格子に割った箱になる"
+    }
    },
    "params": [
     {
@@ -6251,8 +6261,13 @@
     }
    ],
    "before_after": {
-    "before": "Primitive Type が poly で、Rows 13・Columns 24 の球。",
-    "after": "Rows と Columns を下げると面が粗くなり、多面体のような見た目になる。大きさはそのまま。"
+    "before": "Primitive Type が Polygon Mesh で、Rows 13・Columns 24 の球。",
+    "after": "Rows と Columns を下げると面が粗くなり、多面体のような見た目になる。大きさはそのまま。",
+    "image": {
+     "before": "img/nodes/sphere-before.svg",
+     "after": "img/nodes/sphere-after.svg",
+     "alt": "細かい球が、面の粗い多面体になる"
+    }
    },
    "params": [
     {
@@ -6328,7 +6343,12 @@
    ],
    "before_after": {
     "before": "End Caps が切れた、上下とも半径1の開いた筒。",
-    "after": "End Caps を入れると両端に蓋が付き、閉じた円柱になる。"
+    "after": "End Caps を入れると両端に蓋が付き、閉じた円柱になる。",
+    "image": {
+     "before": "img/nodes/tube-before.svg",
+     "after": "img/nodes/tube-after.svg",
+     "alt": "開いた筒の端に蓋が付いて円柱になる"
+    }
    },
    "params": [
     {
@@ -6408,7 +6428,12 @@
    ],
    "before_after": {
     "before": "角度がどちらも0〜360度の、閉じたドーナツ形。",
-    "after": "U Angle を0〜180度にすると、角度の範囲が半分になり輪の一部だけになる。"
+    "after": "U Angle を0〜180度にすると、角度の範囲が半分になり輪の一部だけになる。",
+    "image": {
+     "before": "img/nodes/torus-before.svg",
+     "after": "img/nodes/torus-after.svg",
+     "alt": "閉じた輪が半分の弧になる"
+    }
    },
    "params": [
     {
@@ -6488,7 +6513,12 @@
    ],
    "before_after": {
     "before": "Primitive Type が poly で、Divisions 12 の少し角ばった円。",
-    "after": "Divisions を増やすと点が細かくなり、滑らかな円に近づく。"
+    "after": "Divisions を増やすと点が細かくなり、滑らかな円に近づく。",
+    "image": {
+     "before": "img/nodes/circle-before.svg",
+     "after": "img/nodes/circle-after.svg",
+     "alt": "角ばった12角形が、点を増やしてなめらかな円になる"
+    }
    },
    "params": [
     {
@@ -6568,7 +6598,12 @@
    ],
    "before_after": {
     "before": "Points が2で、両端だけの線分。",
-    "after": "Points を増やすと線の上に等間隔の点が並ぶ。長さはそのまま。"
+    "after": "Points を増やすと線の上に等間隔の点が並ぶ。長さはそのまま。",
+    "image": {
+     "before": "img/nodes/line-before.svg",
+     "after": "img/nodes/line-after.svg",
+     "alt": "両端の2点だけの線に、等間隔の点が並ぶ"
+    }
    },
    "params": [
     {
@@ -6713,7 +6748,12 @@
    ],
    "before_after": {
     "before": "入力の形がそのまま出ている状態。",
-    "after": "Delete Geometry But Keep the Points を入れると、面が消えて点だけが残る。"
+    "after": "Delete Geometry But Keep the Points を入れると、面が消えて点だけが残る。",
+    "image": {
+     "before": "img/nodes/add-before.svg",
+     "after": "img/nodes/add-after.svg",
+     "alt": "格子の面が消えて点だけが残る"
+    }
    },
    "params": [
     {
@@ -6789,7 +6829,12 @@
    ],
    "before_after": {
     "before": "太さのない線だけの状態。",
-    "after": "Wire Radius を上げると、線が管になって立体になる。"
+    "after": "Wire Radius を上げると、線が管になって立体になる。",
+    "image": {
+     "before": "img/nodes/polywire-before.svg",
+     "after": "img/nodes/polywire-after.svg",
+     "alt": "波形の線が、太さのある管になる"
+    }
    },
    "params": [
     {
@@ -6870,7 +6915,12 @@
    ],
    "before_after": {
     "before": "Solid Type が既定の立体が1つある状態。",
-    "after": "Solid Type の番号を変えると、別の種類の立体に置き換わる。"
+    "after": "Solid Type の番号を変えると、別の種類の立体に置き換わる。",
+    "image": {
+     "before": "img/nodes/platonic-before.svg",
+     "after": "img/nodes/platonic-after.svg",
+     "alt": "立方体が、五角形の面の正十二面体に置き換わる"
+    }
    },
    "params": [
     {
@@ -6942,7 +6992,12 @@
    ],
    "before_after": {
     "before": "既定の文字列が平面の文字として出ている状態。",
-    "after": "Text を書き換えると、その文字列の形に置き換わる。"
+    "after": "Text を書き換えると、その文字列の形に置き換わる。",
+    "image": {
+     "before": "img/nodes/font-before.svg",
+     "after": "img/nodes/font-after.svg",
+     "alt": "SOP の文字が VEX の文字に置き換わる"
+    }
    },
    "params": [
     {
@@ -7094,7 +7149,12 @@
    ],
    "before_after": {
     "before": "属性の値が場所ごとにばらつき、境目がはっきりした状態。",
-    "after": "繰り返し回数を上げると、値が周りと平均されて境目がぼける。"
+    "after": "繰り返し回数を上げると、値が周りと平均されて境目がぼける。",
+    "image": {
+     "before": "img/nodes/attribblur-before.svg",
+     "after": "img/nodes/attribblur-after.svg",
+     "alt": "点ごとにばらばらな色が、周りと平均されてなじむ"
+    }
    },
    "params": [
     {
@@ -7491,7 +7551,12 @@
   {
    "before_after": {
     "after": "条件に合う要素だけが名前付きグループに入り、後段で指定できる。",
-    "before": "グループが無く、全体が1つの塊の状態。"
+    "before": "グループが無く、全体が1つの塊の状態。",
+    "image": {
+     "before": "img/nodes/groupexpression-before.svg",
+     "after": "img/nodes/groupexpression-after.svg",
+     "alt": "中心に近い面だけがグループに入る"
+    }
    },
    "category": "選択・削除",
    "cautions": [
@@ -7557,7 +7622,12 @@
   {
    "before_after": {
     "after": "To を prims にすると、面のグループに変わる。",
-    "before": "選ばれているのは point のグループだけの状態。"
+    "before": "選ばれているのは point のグループだけの状態。",
+    "image": {
+     "before": "img/nodes/grouppromote-before.svg",
+     "after": "img/nodes/grouppromote-after.svg",
+     "alt": "点のグループが、面のグループに変わる"
+    }
    },
    "category": "選択・削除",
    "cautions": [
@@ -7632,7 +7702,12 @@
   {
    "before_after": {
     "after": "Operation を or にすると、両方を合わせた1つのグループになる。",
-    "before": "wall と roof という2つのグループが別々にある状態。"
+    "before": "wall と roof という2つのグループが別々にある状態。",
+    "image": {
+     "before": "img/nodes/groupcombine-before.svg",
+     "after": "img/nodes/groupcombine-after.svg",
+     "alt": "wall と roof の2つのグループが1つにまとまる"
+    }
    },
    "category": "選択・削除",
    "cautions": [
@@ -7706,7 +7781,12 @@
   {
    "before_after": {
     "after": "Group Names に wall を書くと、形はそのままでグループだけが無くなる。",
-    "before": "wall というグループが付いている状態。"
+    "before": "wall というグループが付いている状態。",
+    "image": {
+     "before": "img/nodes/groupdelete-before.svg",
+     "after": "img/nodes/groupdelete-after.svg",
+     "alt": "形はそのままで、wall のグループだけが無くなる"
+    }
    },
    "category": "選択・削除",
    "cautions": [
@@ -7769,7 +7849,12 @@
   {
    "before_after": {
     "after": "1つ目の出力に選ばれた面、2つ目に残りの面が分かれて出る。",
-    "before": "選ばれた面と残りの面が1つのジオメトリに混ざっている状態。"
+    "before": "選ばれた面と残りの面が1つのジオメトリに混ざっている状態。",
+    "image": {
+     "before": "img/nodes/split-before.svg",
+     "after": "img/nodes/split-after.svg",
+     "alt": "中央の選んだ面と、残りの面が別々の出力に分かれる"
+    }
    },
    "category": "選択・削除",
    "cautions": [
@@ -7902,7 +7987,12 @@
   {
    "before_after": {
     "after": "既定の項目で、それらが取り除かれたジオメトリになる。",
-    "before": "使われていない点や退化した面が混ざっている状態。"
+    "before": "使われていない点や退化した面が混ざっている状態。",
+    "image": {
+     "before": "img/nodes/clean-before.svg",
+     "after": "img/nodes/clean-after.svg",
+     "alt": "どの面にも使われていない点が取り除かれる"
+    }
    },
    "category": "モデリング",
    "cautions": [
@@ -7976,7 +8066,12 @@
   {
    "before_after": {
     "after": "辺の上限3で、三角形の面に分かれる。",
-    "before": "5角形の面が1枚ある状態。"
+    "before": "5角形の面が1枚ある状態。",
+    "image": {
+     "before": "img/nodes/divide-before.svg",
+     "after": "img/nodes/divide-after.svg",
+     "alt": "五角形の面が三角形に分かれる"
+    }
    },
    "category": "モデリング",
    "cautions": [
@@ -8202,7 +8297,12 @@
   {
    "before_after": {
     "after": "境界に面が張られ、底がふさがった形になる。",
-    "before": "筒の底が開いていて、中が見える状態。"
+    "before": "筒の底が開いていて、中が見える状態。",
+    "image": {
+     "before": "img/nodes/polycap-before.svg",
+     "after": "img/nodes/polycap-after.svg",
+     "alt": "筒の開いた端に面が張られる"
+    }
    },
    "category": "モデリング",
    "cautions": [
@@ -8276,7 +8376,12 @@
   {
    "before_after": {
     "after": "境界の内側が四角形の並びで埋まり、面がつながる。",
-    "before": "面の一部が欠けて穴が開いている状態。"
+    "before": "面の一部が欠けて穴が開いている状態。",
+    "image": {
+     "before": "img/nodes/polyfill-before.svg",
+     "after": "img/nodes/polyfill-after.svg",
+     "alt": "格子の中央の穴が四角形の面でふさがる"
+    }
    },
    "category": "モデリング",
    "cautions": [
@@ -8541,7 +8646,12 @@
    ],
    "before_after": {
     "before": "断面の曲線だけでは、平らな線のまま。",
-    "after": "Revolve で軸の周りに回すと、立体の回転体になる。"
+    "after": "Revolve で軸の周りに回すと、立体の回転体になる。",
+    "image": {
+     "before": "img/nodes/revolve-before.svg",
+     "after": "img/nodes/revolve-after.svg",
+     "alt": "1本の断面の曲線が、軸まわりに回した壺の形になる"
+    }
    },
    "params": [
     {
@@ -8691,7 +8801,12 @@
    ],
    "before_after": {
     "before": "op が twist で strength が 0 のときは、元の形のまま。",
-    "after": "strength を上げると、軸を中心にねじれが強くなる。"
+    "after": "strength を上げると、軸を中心にねじれが強くなる。",
+    "image": {
+     "before": "img/nodes/twist-before.svg",
+     "after": "img/nodes/twist-after.svg",
+     "alt": "まっすぐな角柱が軸まわりにねじれる"
+    }
    },
    "params": [
     {
@@ -9047,7 +9162,12 @@
    ],
    "before_after": {
     "before": "面は平らなまま。",
-    "after": "Ripple を通すと、面に波紋が付く。"
+    "after": "Ripple を通すと、面に波紋が付く。",
+    "image": {
+     "before": "img/nodes/ripple-before.svg",
+     "after": "img/nodes/ripple-after.svg",
+     "alt": "平らな格子に波紋の起伏が付く"
+    }
    },
    "params": [
     {
@@ -9643,7 +9763,12 @@
   {
    "before_after": {
     "after": "間隔を大きくすると点がまばらになり、形の大まかな分布だけが残る。",
-    "before": "Point Separation が 0.1 のままだと、細かい格子で点がびっしり並ぶ。"
+    "before": "Point Separation が 0.1 のままだと、細かい格子で点がびっしり並ぶ。",
+    "image": {
+     "before": "img/nodes/pointsfromvolume-before.svg",
+     "after": "img/nodes/pointsfromvolume-after.svg",
+     "alt": "球の中を埋める点が、間隔を広げるとまばらになる"
+    }
    },
    "category": "ボリューム(VDB)",
    "cautions": [
@@ -9784,7 +9909,12 @@
   {
    "before_after": {
     "after": "回数を増やすと表面がなめらかになり、角が丸くなる。",
-    "before": "Iterations が 0 だと、元のSDFのざらつきがそのまま残る。"
+    "before": "Iterations が 0 だと、元のSDFのざらつきがそのまま残る。",
+    "image": {
+     "before": "img/nodes/vdbsmoothsdf-before.svg",
+     "after": "img/nodes/vdbsmoothsdf-after.svg",
+     "alt": "箱の角がならされて丸くなる"
+    }
    },
    "category": "ボリューム(VDB)",
    "cautions": [
@@ -9925,7 +10055,12 @@
   {
    "before_after": {
     "after": "dilate で回数を増やすと、表面が外へ広がって形が一回り大きくなる。",
-    "before": "Iterations が 0 だと、元の形のまま。"
+    "before": "Iterations が 0 だと、元の形のまま。",
+    "image": {
+     "before": "img/nodes/vdbreshapesdf-before.svg",
+     "after": "img/nodes/vdbreshapesdf-after.svg",
+     "alt": "箱の表面が外へ広がり、一回り大きく角が丸くなる"
+    }
    },
    "category": "ボリューム(VDB)",
    "cautions": [
@@ -11149,7 +11284,12 @@
    ],
    "before_after": {
     "before": "入力が面や曲線のままだと、線として点をたどる処理にはそのまま渡せない。",
-    "after": "Convert Lineを通すと線プリミティブになり、restlength付きで長さも参照できる。"
+    "after": "Convert Lineを通すと線プリミティブになり、restlength付きで長さも参照できる。",
+    "image": {
+     "before": "img/nodes/convertline-before.svg",
+     "after": "img/nodes/convertline-after.svg",
+     "alt": "面の格子が、辺を線にした格子になる"
+    }
    },
    "params": [
     {
@@ -11219,7 +11359,12 @@
    ],
    "before_after": {
     "before": "Close Uがsameclosureのままだと、入力の曲線の端の状態はそのまま出る。",
-    "after": "closesharpにすると端が直線で閉じ、closeroundにすると丸みを付けて閉じた形になる。"
+    "after": "closesharpにすると端が直線で閉じ、closeroundにすると丸みを付けて閉じた形になる。",
+    "image": {
+     "before": "img/nodes/ends-before.svg",
+     "after": "img/nodes/ends-after.svg",
+     "alt": "開いた円弧の両端が直線でつながって閉じる"
+    }
    },
    "params": [
     {
@@ -11555,7 +11700,12 @@
    ],
    "before_after": {
     "before": "素材の中心が原点からずれていて、大きさもまちまちの状態。",
-    "after": "Justify WithをoriginにしてScale to Fitをオンにすると、原点を基準に単位の大きさへそろう。"
+    "after": "Justify WithをoriginにしてScale to Fitをオンにすると、原点を基準に単位の大きさへそろう。",
+    "image": {
+     "before": "img/nodes/matchsize-before.svg",
+     "after": "img/nodes/matchsize-after.svg",
+     "alt": "原点から離れた楕円体が、原点の上へ大きさをそろえて移る"
+    }
    },
    "params": [
     {
@@ -12335,7 +12485,12 @@
    ],
    "before_after": {
     "before": "1つの箱。",
-    "after": "ずらしながら複製され、階段状に並ぶ。"
+    "after": "ずらしながら複製され、階段状に並ぶ。",
+    "image": {
+     "before": "img/nodes/copyxform-before.svg",
+     "after": "img/nodes/copyxform-after.svg",
+     "alt": "1つの箱が、ずれながら階段状に複製される"
+    }
    },
    "params": [
     {
@@ -12417,7 +12572,12 @@
    ],
    "before_after": {
     "before": "形だけがあり、中心が分からない状態。",
-    "after": "各ピースの中心に点が置かれる。"
+    "after": "各ピースの中心に点が置かれる。",
+    "image": {
+     "before": "img/nodes/extractcentroid-before.svg",
+     "after": "img/nodes/extractcentroid-after.svg",
+     "alt": "3つの形それぞれの中心に点が置かれる"
+    }
    },
    "params": [
     {
@@ -12767,7 +12927,12 @@
    ],
    "before_after": {
     "before": "切られていない立体。",
-    "after": "平面で切られ、上側だけが残る。"
+    "after": "平面で切られ、上側だけが残る。",
+    "image": {
+     "before": "img/nodes/knife-before.svg",
+     "after": "img/nodes/knife-after.svg",
+     "alt": "球が斜めの平面で切られ、上側が残る"
+    }
    },
    "params": [
     {
@@ -12917,7 +13082,12 @@
    ],
    "before_after": {
     "before": "曲線が複数に分かれていると、1本の輪郭として扱えない。",
-    "after": "Join を通すと、端同士がつながって1本の曲線になる。"
+    "after": "Join を通すと、端同士がつながって1本の曲線になる。",
+    "image": {
+     "before": "img/nodes/join-before.svg",
+     "after": "img/nodes/join-after.svg",
+     "alt": "3本に分かれた円弧が、1本の曲線につながる"
+    }
    },
    "params": [
     {
@@ -12984,7 +13154,12 @@
    ],
    "before_after": {
     "before": "元の輪郭だけでは、太さのある帯や枠は作れない。",
-    "after": "PolyExpand2D で内側と外側の輪郭を作ると、その間が帯になる。"
+    "after": "PolyExpand2D で内側と外側の輪郭を作ると、その間が帯になる。",
+    "image": {
+     "before": "img/nodes/polyexpand2d-before.svg",
+     "after": "img/nodes/polyexpand2d-after.svg",
+     "alt": "五角形の輪郭の内外に線ができ、幅のある帯になる"
+    }
    },
    "params": [
     {
@@ -13051,7 +13226,12 @@
    ],
    "before_after": {
     "before": "余分な辺が残っていると、面が細かく割れたままになる。",
-    "after": "Edge Collapse で辺を潰すと、両端の点が1つにまとまる。"
+    "after": "Edge Collapse で辺を潰すと、両端の点が1つにまとまる。",
+    "image": {
+     "before": "img/nodes/edgecollapse-before.svg",
+     "after": "img/nodes/edgecollapse-after.svg",
+     "alt": "指定した辺がつぶれて、両端の点が1つになる"
+    }
    },
    "params": [
     {
@@ -13109,7 +13289,12 @@
    ],
    "before_after": {
     "before": "辺の途中に点が無いと、その位置で形を変えられない。",
-    "after": "Edge Divide で点を入れると、辺が分割されて調整できる。"
+    "after": "Edge Divide で点を入れると、辺が分割されて調整できる。",
+    "image": {
+     "before": "img/nodes/edgedivide-before.svg",
+     "after": "img/nodes/edgedivide-after.svg",
+     "alt": "箱の各辺の途中に点が入る"
+    }
    },
    "params": [
     {

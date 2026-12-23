@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img">
+<rect width="320" height="240" rx="10" fill="#23262d"/>
+<polyline points="264.0,120.0 256.1,159.8 233.5,193.5 199.8,216.1 160.0,224.0 120.2,216.1 86.5,193.5 63.9,159.8 56.0,120.0 63.9,80.2 86.5,46.5 120.2,23.9 160.0,16.0" fill="none" stroke="#ffb84d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="264.0" cy="120.0" r="3.0" fill="#ffcc66"/>
+<circle cx="256.1" cy="159.8" r="3.0" fill="#ffcc66"/>
+<circle cx="233.5" cy="193.5" r="3.0" fill="#ffcc66"/>
+<circle cx="199.8" cy="216.1" r="3.0" fill="#ffcc66"/>
+<circle cx="160.0" cy="224.0" r="3.0" fill="#ffcc66"/>
+<circle cx="120.2" cy="216.1" r="3.0" fill="#ffcc66"/>
+<circle cx="86.5" cy="193.5" r="3.0" fill="#ffcc66"/>
+<circle cx="63.9" cy="159.8" r="3.0" fill="#ffcc66"/>
+<circle cx="56.0" cy="120.0" r="3.0" fill="#ffcc66"/>
+<circle cx="63.9" cy="80.2" r="3.0" fill="#ffcc66"/>
+<circle cx="86.5" cy="46.5" r="3.0" fill="#ffcc66"/>
+<circle cx="120.2" cy="23.9" r="3.0" fill="#ffcc66"/>
+<circle cx="160.0" cy="16.0" r="3.0" fill="#ffcc66"/>
+</svg>

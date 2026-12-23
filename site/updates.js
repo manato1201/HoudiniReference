@@ -1,6 +1,13 @@
 /* このサイト自身の更新履歴(静的データ)。新しいものを先頭に足していく。「更新情報」タブが読む。 */
 window.HR_UPDATES = [
   {
+    id: "2026-12-23-node-previews",
+    date: "2026-12-23",
+    title: "使う前と後の図があるノードを 36 から 73 に増やした",
+    description:
+      "Box・Sphere・Twist・Polyfill・Revolve などの SOP 37 ノードに、使う前と後の図を足した。どれも Houdini 22 で実際に cook したジオメトリを簡易に描いたもの。Sphere の説明の Primitive Type の名前も直した。"
+  },
+  {
     id: "2026-12-18-new-badges",
     date: "2026-12-18",
     title: "前回から増えた項目と適用中の絞り込みが分かるようにし、マークを変えた",

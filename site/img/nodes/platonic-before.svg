@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img">
+<rect width="320" height="240" rx="10" fill="#23262d"/>
+<polygon points="82.4,162.8 82.4,64.4 173.7,34.4 173.7,132.8" fill="#4d535f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="173.7,132.8 173.7,34.4 237.6,77.2 237.6,175.6" fill="#424854" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="173.7,132.8 237.6,175.6 146.3,205.6 82.4,162.8" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="237.6,77.2 173.7,34.4 82.4,64.4 146.3,107.2" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="146.3,205.6 146.3,107.2 82.4,64.4 82.4,162.8" fill="#424854" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="237.6,175.6 237.6,77.2 146.3,107.2 146.3,205.6" fill="#4d535f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+</svg>

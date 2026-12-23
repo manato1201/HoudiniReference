@@ -60,6 +60,8 @@ def project(p, view):
     x, y, z = p
     if view == "top":
         return x, z, 0.0
+    if view == "front":
+        return x, -y, 0.0
     a, b = math.radians(35), math.radians(28)
     sx = x * math.cos(a) - z * math.sin(a)
     sz = x * math.sin(a) + z * math.cos(a)
@@ -133,7 +135,7 @@ def render(geos, view, tf, opts):
             P = [T(p) for p in g["pts"]]
             out.append('<polyline points="%s" fill="none" stroke="#6ea8ff" stroke-width="1.2" stroke-dasharray="3 2"/>' % " ".join(f"{x:.1f},{y:.1f}" for x, y, _ in P))
     if show_pts:
-        for g in geos:
+        for g in (geos[1:] if opts.get("points_last") else geos):
             for i, p in enumerate(g["pts"]):
                 x, y, _ = T(p)
                 c = hexc(g["ptcd"][i]) if g["ptcd"] else "#ffcc66"
@@ -359,6 +361,228 @@ def ex_dissolve():
     gp = mk("group", g, crname="d", entity="edge", groupnumber=1, pattern="p6-7 p7-8 p8-9")
     ds = mk("dissolve::2.0", gp, group="d")
     return dict(before=[g], after=[ds], view="top", opts=dict(solid=False, points=False))
+
+def front_grid(n=9, color="{0.3, 0.33, 0.42}"):
+    return wrangle(mk("grid", size=(4, 4), rows=n, cols=n), f"@Cd = {color};", cls="primitive")
+
+ORANGE, BLUE, DARK = "{1, 0.55, 0.1}", "{0.35, 0.6, 1}", "{0.3, 0.33, 0.42}"
+
+def ex_box():
+    return dict(before=[mk("box", type=0, size=(1.8, 1.8, 1.8))], after=[mk("box", type=1, size=(1.8, 1.8, 1.8), divrate=(7, 7, 7))], view="iso", opts={})
+
+def ex_sphere():
+    return dict(before=[mk("sphere", type=2, rows=13, cols=24)], after=[mk("sphere", type=2, rows=5, cols=8)], view="iso", opts={})
+
+def ex_tube():
+    a = mk("tube", type=1, cap=0, height=2.2, rad=(1, 1), cols=20)
+    b = mk("tube", type=1, cap=1, height=2.2, rad=(1, 1), cols=20)
+    return dict(before=[a], after=[b], view="iso", opts={})
+
+def ex_torus():
+    a = mk("torus", rows=28, cols=12, rad=(1.3, 0.45))
+    b = mk("torus", rows=28, cols=12, rad=(1.3, 0.45), angleu=(0, 180), closeu=0)
+    return dict(before=[a], after=[b], view="iso", opts={})
+
+def ex_circle():
+    return dict(before=[mk("circle", type=1, orient=2, divs=12)], after=[mk("circle", type=1, orient=2, divs=48)], view="top", opts=dict(points=True, r=2.4, solid=True))
+
+def ex_line():
+    return dict(before=[mk("line", dir=(1, 0, 0), dist=4, points=2)], after=[mk("line", dir=(1, 0, 0), dist=4, points=11)], view="top", opts=dict(points=True, r=3.4))
+
+def ex_platonic():
+    return dict(before=[mk("platonic", type=1)], after=[mk("platonic", type=4)], view="iso", opts={})
+
+def ex_font():
+    a = mk("font", text="SOP", fontsize=1.0, type=2)
+    b = mk("font", text="VEX", fontsize=1.0, type=2)
+    return dict(before=[a], after=[b], view="front", opts=dict(points=False, solid=True))
+
+def ex_add():
+    g = mk("grid", size=(4, 4), rows=7, cols=7)
+    a = mk("add", g, keep=1)
+    return dict(before=[g], after=[a], view="top", opts=dict(r=3.0, solid=True))
+
+def ex_polywire():
+    ln = mk("line", dir=(1, 0, 0), origin=(-2, 0, 0), dist=4, points=24)
+    w = wrangle(ln, "@P.y = sin(@P.x * 2.4) * 0.7;")
+    pw = mk("polywire", w, radius=0.22, div=10)
+    return dict(before=[w], after=[pw], view="iso", opts=dict(points=False))
+
+def ex_attribblur():
+    g = mk("grid", size=(4, 4), rows=15, cols=15)
+    c = wrangle(g, "@Cd = fit01(rand(@ptnum), {0.1, 0.2, 0.4}, {1, 0.75, 0.2});")
+    bl = mk("attribblur", c, attributes="Cd", iterations=90)
+    return dict(before=[c], after=[bl], view="top", opts=dict(points=True, r=4.4, solid=False))
+
+def ex_split():
+    g = front_grid(9)
+    gp = mk("groupcreate", g, groupname="pick", groupbounding=1, boundtype=0, size=(2.4, 1, 2.4))
+    col = wrangle(gp, f'if (inprimgroup(0, "pick", @primnum)) @Cd = {ORANGE};', cls="primitive")
+    sp = mk("split", col, group="pick", grouptype=4)
+    picked = mk("xform", sp, t=(-2.6, 0, 0))
+    rest = geo.createNode("xform"); rest.setInput(0, sp, 1); rest.parm("tx").set(2.6)
+    return dict(before=[col], after=[picked, rest], view="top", opts=dict(points=False, solid=False))
+
+def ex_clean():
+    g = mk("grid", size=(4, 4), rows=4, cols=4)
+    stray = mk("scatter::2.0", mk("grid", size=(5.4, 5.4), rows=2, cols=2), forcetotal=1, npts=40, seed=9)
+    m = mk("merge", g, stray)
+    c = mk("clean", m, delunusedpts=1)
+    return dict(before=[m], after=[c], view="top", opts=dict(points=True, r=3.0, solid=True))
+
+def ex_divide():
+    p = mk("circle", type=1, orient=2, divs=5, rad=(1.6, 1.6))
+    d = mk("divide", p, convex=1, usemaxsides=1, numsides=3)
+    return dict(before=[p], after=[d], view="top", opts=dict(points=True, r=3.4, solid=True))
+
+def ex_polyfill():
+    g = mk("grid", size=(4, 4), rows=9, cols=9)
+    hole = mk("blast", g, group="18-21 26-29 34-37 42-45", grouptype=4)
+    pf = mk("polyfill", hole, group="", fillmode=4)
+    return dict(before=[hole], after=[pf], view="top", opts=dict(points=False, solid=True))
+
+def ex_twist():
+    bx = mk("box", type=1, size=(0.9, 0.9, 3.4), dodivs=1, divs=(3, 3, 16))
+    tw = mk("twist", bx, op=0, paxis=2, strength=55)
+    return dict(before=[bx], after=[tw], view="iso", opts={})
+
+def ex_ripple():
+    g = mk("grid", size=(5, 5), rows=34, cols=34)
+    rp = mk("ripple::2.0", g, height=0.28, wavelength=1.1, nripples=4, decay=0.15)
+    return dict(before=[g], after=[rp], view="iso", opts=dict(solid=False))
+
+def ex_pointsfromvolume():
+    sp = mk("sphere", type=2, rows=18, cols=24)
+    a = mk("pointsfromvolume", sp, particlesep=0.16)
+    b = mk("pointsfromvolume", sp, particlesep=0.36)
+    return dict(before=[a], after=[b], view="iso", opts=dict(r=1.8))
+
+def vdb_poly(src):
+    return mk("convertvdb", src, conversion=2)
+
+def ex_vdbreshapesdf():
+    bx = mk("box", type=1, size=(1.4, 1.4, 1.4))
+    v = mk("vdbfrompolygons", bx, voxelsize=0.14)
+    d = mk("vdbreshapesdf", v, operation="dilate", iterations=5)
+    return dict(before=[vdb_poly(v)], after=[vdb_poly(d)], view="iso", opts={})
+
+def ex_vdbsmoothsdf():
+    bx = mk("box", type=1, size=(1.6, 1.6, 1.6))
+    v = mk("vdbfrompolygons", bx, voxelsize=0.13)
+    s = mk("vdbsmoothsdf", v, iterations=4)
+    return dict(before=[vdb_poly(v)], after=[vdb_poly(s)], view="iso", opts={})
+
+def ex_convertline():
+    g = mk("grid", size=(4, 4), rows=6, cols=6)
+    c = mk("convertline", g)
+    return dict(before=[g], after=[c], view="top", opts=dict(points=False, solid=True))
+
+def ex_ends():
+    c = mk("circle", type=1, orient=2, divs=12, rad=(1.6, 1.6), arc=1, angle=(0, 270))
+    e = mk("ends", c, closeu=2)
+    return dict(before=[c], after=[e], view="top", opts=dict(points=True, r=3.0, solid=False))
+
+def ex_matchsize():
+    ref = mk("grid", size=(3, 3), rows=7, cols=7)
+    sp = mk("sphere", type=2, rows=10, cols=14, rad=(0.3, 0.7, 0.3), t=(1.1, 1.2, 0.9))
+    ms = mk("matchsize", sp, justifytarget=0, doscale=1)
+    return dict(before=[ref, sp], after=[ref, ms], view="iso", opts=dict(solid=False))
+
+def ex_copyxform():
+    bx = mk("box", type=1, size=(0.8, 0.8, 0.8))
+    cp = mk("copyxform", bx, ncy=5, t=(1.0, 0.5, 0))
+    return dict(before=[bx], after=[cp], view="iso", opts={})
+
+def ex_extractcentroid():
+    a = mk("sphere", type=2, rad=(0.6, 0.6, 0.6), t=(-1.6, 0, 0), rows=8, cols=12)
+    b = mk("box", type=1, size=(1, 1, 1))
+    c = mk("tube", type=1, cap=1, rad=(0.45, 0.45), height=1.4, cols=12, t=(1.6, 0, 0))
+    m = mk("merge", a, b, c)
+    cn = mk("connectivity", m, connecttype=1, attribname="class")
+    ec = mk("extractcentroid", cn, partitiontype=1, pieceattrib="class")
+    return dict(before=[m], after=[m, ec], view="iso", opts=dict(points=True, points_last=True, r=5.0, solid=False))
+
+def ex_knife():
+    sp = mk("sphere", type=2, rows=16, cols=24, rad=(1.2, 1.2, 1.2))
+    kn = mk("clip::2.0", sp, clipop=0, dir=(0.25, 1, 0))
+    return dict(before=[sp], after=[kn], view="iso", opts={})
+
+def ex_join():
+    arcs = [mk("circle", type=1, orient=2, divs=8, rad=(1.5, 1.5), arc=1, angle=(a, a + 80)) for a in (0, 130, 250)]
+    m = mk("merge", *arcs)
+    j = mk("join", m)
+    return dict(before=[m], after=[j], view="top", opts=dict(points=True, r=3.0, solid=False))
+
+def ex_polyexpand2d():
+    c = mk("circle", type=1, orient=2, divs=5, rad=(1.4, 1.4))
+    e = mk("polyexpand2d", c, output=1, offset=0.3, outputinside=1, outputoutside=1)
+    return dict(before=[c], after=[e], view="top", opts=dict(points=False, solid=True))
+
+def ex_edgedivide():
+    g = mk("box", type=0, size=(1.8, 1.8, 1.8))
+    ed = mk("edgedivide", g, group="p0-1 p1-2 p2-3 p3-0 p4-5 p5-6 p6-7 p7-4", numdivs=4)
+    return dict(before=[g], after=[ed], view="iso", opts=dict(points=True, r=3.4))
+
+def ex_revolve():
+    ln = mk("line", dir=(0, 1, 0), origin=(1, -1.4, 0), dist=2.8, points=18)
+    prof = wrangle(ln, "@P.x = 0.55 + 0.45 * sin(@P.y * 2.6) * sin(@P.y * 0.9 + 1.4) + 0.25;")
+    rv = mk("revolve::2.0", prof, origin=(0, 0, 0), dir=(0, 1, 0), divs=28)
+    return dict(before=[prof], after=[rv], view="iso", opts=dict(points=False))
+
+def ex_polycap():
+    tb = mk("tube", type=1, cap=0, height=2.0, rad=(1, 1), cols=16)
+    flipped = mk("xform", tb, r=(180, 0, 0))
+    pc = mk("polycap", tb)
+    return dict(before=[tb], after=[pc], view="iso", opts={})
+
+def ex_measure():
+    g = mk("grid", size=(4, 4), rows=8, cols=8)
+    w = wrangle(g, "@P.x = sign(@P.x) * pow(abs(@P.x / 2), 2.0) * 2; @P.z = sign(@P.z) * pow(abs(@P.z / 2), 2.0) * 2;")
+    ms = mk("measure::2.0", w, measure=1)
+    col = wrangle(ms, "float a = fit(f@area, 0.0, 0.7, 0, 1); @Cd = lerp({0.12, 0.2, 0.4}, {1, 0.7, 0.15}, a);", cls="primitive")
+    return dict(before=[w], after=[col], view="top", opts=dict(points=False, solid=True))
+
+def ex_groupexpression():
+    g = front_grid(11)
+    ge = mk("groupexpression", g, grouptype=0, groupname1="g", snippet1="length(@P) < 1.5")
+    col = wrangle(ge, f'if (inprimgroup(0, "g", @primnum)) @Cd = {ORANGE};', cls="primitive")
+    return dict(before=[g], after=[col], view="top", opts=dict(points=False, solid=False))
+
+def picked_points():
+    g = front_grid(7)
+    return mk("groupcreate", g, groupname="g", grouptype=1, groupbounding=1, boundtype=0, size=(1.6, 1, 1.6))
+
+def ex_grouppromote():
+    gp = picked_points()
+    a = wrangle(gp, f'@Cd = inpointgroup(0, "g", @ptnum) ? {ORANGE} : {DARK};')
+    pr = mk("grouppromote", gp, fromtype1=2, totype1=0, group1="g")
+    b = wrangle(pr, f'@Cd = inprimgroup(0, "g", @primnum) ? {ORANGE} : {DARK};', cls="primitive")
+    return dict(before=[a], after=[b], view="top", opts=dict(points=True, r=4.0, solid=False))
+
+def two_groups():
+    g = front_grid(9)
+    w = mk("groupcreate", g, groupname="wall", groupbounding=1, boundtype=0, size=(1.6, 1, 4), t=(-1.2, 0, 0))
+    return mk("groupcreate", w, groupname="roof", groupbounding=1, boundtype=0, size=(4, 1, 1.6), t=(0, 0, -1.2))
+
+def ex_groupcombine():
+    g = two_groups()
+    a = wrangle(g, f'if (inprimgroup(0, "wall", @primnum)) @Cd = {ORANGE}; if (inprimgroup(0, "roof", @primnum)) @Cd = {BLUE};', cls="primitive")
+    gc = mk("groupcombine", g, grouptype1=2, group1="all", group_a1="wall", op_ab1=1, group_b1="roof")
+    b = wrangle(gc, f'if (inprimgroup(0, "all", @primnum)) @Cd = {ORANGE};', cls="primitive")
+    return dict(before=[a], after=[b], view="top", opts=dict(points=False, solid=False))
+
+def ex_groupdelete():
+    g = front_grid(9)
+    gc = mk("groupcreate", g, groupname="wall", groupbounding=1, boundtype=0, size=(1.6, 1, 4), t=(-1.2, 0, 0))
+    a = wrangle(gc, f'if (inprimgroup(0, "wall", @primnum)) @Cd = {ORANGE};', cls="primitive")
+    gd = mk("groupdelete", gc, enable1=1, grouptype1=0, group1="wall")
+    b = wrangle(gd, f'if (inprimgroup(0, "wall", @primnum)) @Cd = {ORANGE};', cls="primitive")
+    return dict(before=[a], after=[b], view="top", opts=dict(points=False, solid=False))
+
+def ex_edgecollapse():
+    g = mk("grid", size=(4, 4), rows=5, cols=5)
+    ec = mk("edgecollapse", g, group="p6-7 p12-13 p16-17 p18-23")
+    return dict(before=[g], after=[ec], view="top", opts=dict(points=True, r=3.0, solid=True))
 
 EXAMPLES = {k[3:]: v for k, v in list(globals().items()) if k.startswith("ex_")}
 

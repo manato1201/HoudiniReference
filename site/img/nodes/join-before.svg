@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img">
+<rect width="320" height="240" rx="10" fill="#23262d"/>
+<polyline points="264.8,120.8 263.2,139.0 258.5,156.6 250.8,173.2 240.3,188.2 227.4,201.1 212.4,211.6 195.8,219.3 178.2,224.0" fill="none" stroke="#ffb84d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="92.6,201.1 79.7,188.2 69.2,173.2 61.5,156.6 56.8,139.0 55.2,120.8 56.8,102.6 61.5,85.0 69.2,68.4" fill="none" stroke="#ffb84d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="124.2,22.3 141.8,17.6 160.0,16.0 178.2,17.6 195.8,22.3 212.4,30.0 227.4,40.5 240.3,53.4 250.8,68.4" fill="none" stroke="#ffb84d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="264.8" cy="120.8" r="3.0" fill="#ffcc66"/>
+<circle cx="263.2" cy="139.0" r="3.0" fill="#ffcc66"/>
+<circle cx="258.5" cy="156.6" r="3.0" fill="#ffcc66"/>
+<circle cx="250.8" cy="173.2" r="3.0" fill="#ffcc66"/>
+<circle cx="240.3" cy="188.2" r="3.0" fill="#ffcc66"/>
+<circle cx="227.4" cy="201.1" r="3.0" fill="#ffcc66"/>
+<circle cx="212.4" cy="211.6" r="3.0" fill="#ffcc66"/>
+<circle cx="195.8" cy="219.3" r="3.0" fill="#ffcc66"/>
+<circle cx="178.2" cy="224.0" r="3.0" fill="#ffcc66"/>
+<circle cx="92.6" cy="201.1" r="3.0" fill="#ffcc66"/>
+<circle cx="79.7" cy="188.2" r="3.0" fill="#ffcc66"/>
+<circle cx="69.2" cy="173.2" r="3.0" fill="#ffcc66"/>
+<circle cx="61.5" cy="156.6" r="3.0" fill="#ffcc66"/>
+<circle cx="56.8" cy="139.0" r="3.0" fill="#ffcc66"/>
+<circle cx="55.2" cy="120.8" r="3.0" fill="#ffcc66"/>
+<circle cx="56.8" cy="102.6" r="3.0" fill="#ffcc66"/>
+<circle cx="61.5" cy="85.0" r="3.0" fill="#ffcc66"/>
+<circle cx="69.2" cy="68.4" r="3.0" fill="#ffcc66"/>
+<circle cx="124.2" cy="22.3" r="3.0" fill="#ffcc66"/>
+<circle cx="141.8" cy="17.6" r="3.0" fill="#ffcc66"/>
+<circle cx="160.0" cy="16.0" r="3.0" fill="#ffcc66"/>
+<circle cx="178.2" cy="17.6" r="3.0" fill="#ffcc66"/>
+<circle cx="195.8" cy="22.3" r="3.0" fill="#ffcc66"/>
+<circle cx="212.4" cy="30.0" r="3.0" fill="#ffcc66"/>
+<circle cx="227.4" cy="40.5" r="3.0" fill="#ffcc66"/>
+<circle cx="240.3" cy="53.4" r="3.0" fill="#ffcc66"/>
+<circle cx="250.8" cy="68.4" r="3.0" fill="#ffcc66"/>
+</svg>

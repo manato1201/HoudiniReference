@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img">
+<rect width="320" height="240" rx="10" fill="#23262d"/>
+<polygon points="82.8,43.0 134.1,43.0 134.1,94.3 82.8,94.3" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="134.1,43.0 185.5,43.0 185.5,94.3 134.1,94.3" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="185.5,43.0 236.8,43.0 236.8,94.3 185.5,94.3" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="82.8,94.3 134.1,94.3 134.1,145.7 82.8,145.7" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="134.1,94.3 185.5,94.3 185.5,145.7 134.1,145.7" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="185.5,94.3 236.8,94.3 236.8,145.7 185.5,145.7" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="82.8,145.7 134.1,145.7 134.1,197.0 82.8,197.0" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="134.1,145.7 185.5,145.7 185.5,197.0 134.1,197.0" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="185.5,145.7 236.8,145.7 236.8,197.0 185.5,197.0" fill="#5d636f" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="82.8" cy="43.0" r="3.0" fill="#ffcc66"/>
+<circle cx="134.1" cy="43.0" r="3.0" fill="#ffcc66"/>
+<circle cx="185.5" cy="43.0" r="3.0" fill="#ffcc66"/>
+<circle cx="236.8" cy="43.0" r="3.0" fill="#ffcc66"/>
+<circle cx="82.8" cy="94.3" r="3.0" fill="#ffcc66"/>
+<circle cx="134.1" cy="94.3" r="3.0" fill="#ffcc66"/>
+<circle cx="185.5" cy="94.3" r="3.0" fill="#ffcc66"/>
+<circle cx="236.8" cy="94.3" r="3.0" fill="#ffcc66"/>
+<circle cx="82.8" cy="145.7" r="3.0" fill="#ffcc66"/>
+<circle cx="134.1" cy="145.7" r="3.0" fill="#ffcc66"/>
+<circle cx="185.5" cy="145.7" r="3.0" fill="#ffcc66"/>
+<circle cx="236.8" cy="145.7" r="3.0" fill="#ffcc66"/>
+<circle cx="82.8" cy="197.0" r="3.0" fill="#ffcc66"/>
+<circle cx="134.1" cy="197.0" r="3.0" fill="#ffcc66"/>
+<circle cx="185.5" cy="197.0" r="3.0" fill="#ffcc66"/>
+<circle cx="236.8" cy="197.0" r="3.0" fill="#ffcc66"/>
+</svg>
