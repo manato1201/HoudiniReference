@@ -89,6 +89,12 @@ def bounds(geos, view):
     return min(xs), max(xs), min(ys), max(ys)
 
 
+def facing(pts2):
+    """画面上の頂点の回りの向きで、こちらを向いた面かを見る(Houdini の面は表から見て時計回り)"""
+    area = sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(pts2, pts2[1:] + pts2[:1]))
+    return area < 0
+
+
 def render(geos, view, tf, opts):
     mnx, mxx, mny, mxy = tf
     s = min((W - 2 * PAD) / max(mxx - mnx, 1e-6), (H - 2 * PAD) / max(mxy - mny, 1e-6))
@@ -126,6 +132,8 @@ def render(geos, view, tf, opts):
                 lum = abs((n[0]*0.3 + n[1]*0.8 + n[2]*0.5) / l / 1.0)
                 v = int(0x32 + min(1.0, lum) * 0x36)
                 fill = "#%02x%02x%02x" % (v, v + 6, v + 18)
+            if opts.get("inside") and not facing(pts2):
+                fill = "#171a21"  # 開いた口からのぞく内側は暗くする
             out.append(f'<polygon points="{d}" fill="{fill}" stroke="#8d97a8" stroke-width="0.8" stroke-linejoin="round"/>')
         else:
             out.append(f'<polyline points="{d}" fill="none" stroke="#ffb84d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>')
@@ -136,7 +144,13 @@ def render(geos, view, tf, opts):
             out.append('<polyline points="%s" fill="none" stroke="#6ea8ff" stroke-width="1.2" stroke-dasharray="3 2"/>' % " ".join(f"{x:.1f},{y:.1f}" for x, y, _ in P))
     if show_pts:
         for g in (geos[1:] if opts.get("points_last") else geos):
+            seen = None
+            if opts.get("cull"):  # 裏側に隠れる点は描かない
+                P = [T(q) for q in g["pts"]]
+                seen = {i for idx, _, _, _ in g["prims"] if facing([P[j] for j in idx]) for i in idx}
             for i, p in enumerate(g["pts"]):
+                if seen is not None and i not in seen:
+                    continue
                 x, y, _ = T(p)
                 c = hexc(g["ptcd"][i]) if g["ptcd"] else "#ffcc66"
                 out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{opts.get("r", 2.4)}" fill="{c}"/>')
@@ -376,7 +390,7 @@ def ex_sphere():
 def ex_tube():
     a = mk("tube", type=1, cap=0, height=2.2, rad=(1, 1), cols=20)
     b = mk("tube", type=1, cap=1, height=2.2, rad=(1, 1), cols=20)
-    return dict(before=[a], after=[b], view="iso", opts={})
+    return dict(before=[a], after=[b], view="iso", opts=dict(inside=True))
 
 def ex_torus():
     a = mk("torus", rows=28, cols=12, rad=(1.3, 0.45))
@@ -521,7 +535,7 @@ def ex_polyexpand2d():
 def ex_edgedivide():
     g = mk("box", type=0, size=(1.8, 1.8, 1.8))
     ed = mk("edgedivide", g, group="p0-1 p1-2 p2-3 p3-0 p4-5 p5-6 p6-7 p7-4", numdivs=4)
-    return dict(before=[g], after=[ed], view="iso", opts=dict(points=True, r=3.4))
+    return dict(before=[g], after=[ed], view="iso", opts=dict(points=True, r=3.4, cull=True))
 
 def ex_revolve():
     ln = mk("line", dir=(0, 1, 0), origin=(1, -1.4, 0), dist=2.8, points=18)
@@ -533,7 +547,7 @@ def ex_polycap():
     tb = mk("tube", type=1, cap=0, height=2.0, rad=(1, 1), cols=16)
     flipped = mk("xform", tb, r=(180, 0, 0))
     pc = mk("polycap", tb)
-    return dict(before=[tb], after=[pc], view="iso", opts={})
+    return dict(before=[tb], after=[pc], view="iso", opts=dict(inside=True))
 
 def ex_measure():
     g = mk("grid", size=(4, 4), rows=8, cols=8)
