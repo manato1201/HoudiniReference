@@ -5,15 +5,15 @@
  },
  "https://www.sidefx.com/forum/feeds/topics/": {
   "etag": "",
-  "last_modified": "Tue, 22 Dec 2026 07:16:01 GMT"
+  "last_modified": "Thu, 24 Dec 2026 16:23:05 GMT"
  },
  "https://www.sidefx.com/changelog/rss/22_0/": {
   "etag": "",
-  "last_modified": "Tue, 22 Dec 2026 21:42:37 GMT"
+  "last_modified": "Wed, 23 Dec 2026 19:29:56 GMT"
  },
  "https://www.sidefx.com/changelog/rss/21_0/": {
   "etag": "",
-  "last_modified": "Thu, 24 Dec 2026 01:30:01 GMT"
+  "last_modified": "Fri, 25 Dec 2026 01:22:40 GMT"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCegWLyW4CYzph4dYW-gYy0g": {
   "etag": "",
@@ -32,19 +32,19 @@
   "last_modified": ""
  },
  "https://qiita.com/tags/houdini/feed": {
-  "etag": "W/\"be2aaaeda1af45e2c3ecd7fafeb4e89c\"",
+  "etag": "W/\"ef7ea45a78555c6f3b44c63446c43b9e\"",
   "last_modified": ""
  },
  "https://zenn.dev/topics/houdini/feed": {
   "etag": "",
-  "last_modified": "Thu, 24 Dec 2026 01:29:47 GMT"
+  "last_modified": "Fri, 25 Dec 2026 01:22:26 GMT"
  },
  "https://api.github.com/repos/sideeffects/SideFXLabs/releases?per_page=8": {
-  "etag": "W/\"3b911308f55891dbb0ba3d49658e7849f41ff2c13c528c09e56b872cb8fb17cc\"",
+  "etag": "W/\"9566338ee84c8e98fd8aadd4451e7cfe26c2e713810dfe9e45e3dcaea2a01d2e\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniEngineForUnreal/releases?per_page=10": {
-  "etag": "W/\"63a95ac057b0a8ba092b93eb75a1e77e04680c8612a5b015deb81978d1003b82\"",
+  "etag": "W/\"61e259ea7b5494195246b9865b52c4ab22c7818b04ca49e4c182936d24089b80\"",
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniEngineForUnity/releases?per_page=10": {
@@ -52,7 +52,7 @@
   "last_modified": ""
  },
  "https://api.github.com/repos/sideeffects/HoudiniNiagara/releases?per_page=8": {
-  "etag": "W/\"0a16593c9b22163678a8d0b46a8ad0f3c70b9b8e293144548faf9cf1052a4e2f\"",
+  "etag": "W/\"c6d9e7bb081192e5d9b0e72fbe97f257336e753ed28c690e756da8193d5129f5\"",
   "last_modified": ""
  },
  "https://www.sidefx.com/forum/feeds/forum/10/": {
