@@ -367,3 +367,22 @@ input[type="search"]:focus-visible, select:focus-visible { border-color: var(--a
 .pv-actions [hidden] { display: none; }
 .pv-pos { margin-left: auto; font-size: var(--fs-0); color: var(--muted); }
 body:has(dialog[open]) { overflow: hidden; }
+/* 検索・戻る・ページ送り */
+.hit { background: var(--accent-soft); color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.pager { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; justify-content: center; margin-block: var(--s5); color: var(--muted); font-size: var(--fs-0); }
+.pager .btn { min-width: 40px; min-height: 40px; }
+.pager .btn[disabled] { opacity: .45; cursor: not-allowed; }
+.pager .btn[aria-current="page"] { background: var(--h-checked); color: var(--h-checked-fg); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.backbar { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); align-items: center; margin-bottom: var(--s3); }
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; font-size: var(--fs-0); color: var(--muted); }
+.crumbs > * + *::before { content: "/" / ""; display: inline-block; margin-inline: var(--s2); color: var(--muted); }
+.crumb { font: inherit; color: var(--muted); background: none; border: 0; padding: 4px 0; min-height: 32px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.crumb:hover { color: var(--accent); }
+.crumbs [aria-current] { color: var(--text); }
+.near { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; justify-content: center; margin: var(--s2) 0; padding: 0; list-style: none; }
+.near-h { display: block; margin-top: var(--s3); }
+/* ノードの絞り込み: 広い画面はいつも開いた列、狭い画面は折りたたみ(詳細を開いている間は隠す) */
+.n-filters > .n-group + .n-group { margin-top: var(--s4); }
+.n-filters > summary { min-height: 40px; padding: var(--s2) 0; color: var(--h-label); cursor: pointer; }
+@media (min-width: 900px) { .n-filters > summary { display: none; } }
+@media (max-width: 899px) { .n-filters > summary + .n-group { margin-top: var(--s2); } .nodes-panel.is-detail .n-filters { display: none; } }

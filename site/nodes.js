@@ -70,25 +70,43 @@
   var S = { nodes: [], ctx: "", cat: "", q: "", ver: "", id: "", root: null, onChange: null, rows: [], fav: null };
 
   function filtered() {
-    var terms = S.q.toLowerCase().split(/\s+/).filter(Boolean);
-    return S.nodes.filter(function (n) {
+    var ts = window.HRSearch.terms(S.q);
+    var near = {};
+    var rows = S.nodes.filter(function (n) {
       if (S.ctx && n.context !== S.ctx) return false;
       if (S.cat && n.category !== S.cat) return false;
       if (S.ver === "ok" && !n.verified) return false;
       if (S.ver === "unv" && n.verified) return false;
-      if (!terms.length) return true;
-      var h = [n.name, n.type, n.context, n.category, n.what, n.how].concat(strList(n.use_cases), strList(n.example_points), strList(n.cautions), paramsOf(n).map(function (x) { return x.name + " " + str(x.note); })).join(" ").toLowerCase();
-      return terms.every(function (t) { return h.indexOf(t) >= 0; });
+      if (!ts.length) return true;
+      near[n.id] = window.HRSearch.score(docOf(n), ts);
+      return near[n.id] > 0;
     });
+    return ts.length ? rows.sort(function (a, b) { return near[b.id] - near[a.id]; }) : rows;   // 検索しているときは近い順
+  }
+  var docs = {};   // 検索用にそろえた文字。ノードごとに 1 回だけ作る
+  function docOf(n) {
+    if (!docs[n.id]) {
+      var rest = [n.how].concat(strList(n.use_cases), strList(n.example_points), strList(n.cautions), paramsOf(n).map(function (x) { return x.name + " " + str(x.note); })).join(" ");
+      docs[n.id] = window.HRSearch.prepare([[n.name, 50], [str(n.type) + " " + n.id, 40], [n.context + " " + str(n.category), 25], [n.what, 15], [rest, 8]]);
+    }
+    return docs[n.id];
+  }
+  function hits(nodes, q) {
+    var ts = window.HRSearch.terms(q);
+    return nodes.filter(function (n) { return window.HRSearch.score(docOf(n), ts) > 0; }).length;
   }
   function count(list, key) {
     var m = {};
     list.forEach(function (n) { m[n[key]] = (m[n[key]] || 0) + 1; });
     return m;
   }
-  function sync() {
-    if (S.onChange) S.onChange(S.id);
+  /* 今の画面を app.js に知らせる(URL へ写す)。push = 履歴に残す / replace = 残さない */
+  function sync(mode) {
+    if (S.onChange) S.onChange({ id: S.id, q: S.q, ctx: S.ctx, cat: S.cat, ver: S.ver }, mode || "push");
   }
+
+  /* 打ち終わった検索語を URL へ写す(まだ写していないときだけ) */
+  function flush() { if (S.typing) { window.clearTimeout(S.typing); S.typing = 0; sync("replace"); } }
 
   function filterButton(label, n, active, onClick) {
     var b = el("button", "nf-item");
@@ -107,26 +125,34 @@
     search.appendChild(el("span", "lbl", "ノードを検索"));
     var inp = el("input");
     inp.type = "search"; inp.id = "nq"; inp.value = S.q; inp.autocomplete = "off"; inp.placeholder = "名前・説明(スペースで AND)";
-    inp.addEventListener("input", function () { S.q = inp.value; S.id = ""; var pos = inp.selectionStart; renderPanel(); var again = document.getElementById("nq"); if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (e) { /* 無視 */ } } sync(); });
+    inp.addEventListener("input", function () { var wasOpen = !!S.id; S.q = inp.value; S.id = ""; window.clearTimeout(S.typing); S.typing = 0; if (wasOpen) sync(); else S.typing = window.setTimeout(flush, 250); var pos = inp.selectionStart; renderPanel(); var again = document.getElementById("nq"); if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (e) { /* 無視 */ } } });
     search.appendChild(inp);
     side.appendChild(search);
+
+    /* 狭い画面では、一覧がすぐ見えるように絞り込みを折りたたむ(広い画面では CSS で見出しを消し、いつも開いておく) */
+    var box = el("details", "n-filters"), on = [S.ctx, S.cat, S.ver === "ok" ? "確認済み" : S.ver ? "未確認" : ""].filter(Boolean);
+    var narrow = window.matchMedia("(max-width: 899px)").matches;
+    box.open = !narrow || !!S.filtersOpen;
+    box.appendChild(el("summary", null, "絞り込み" + (on.length ? "(" + on.join(" ・ ") + ")" : "")));
+    if (narrow) box.addEventListener("toggle", function () { S.filtersOpen = box.open; });
+    side.appendChild(box);
 
     var ctxCounts = count(S.nodes.filter(function (n) { return !S.cat || n.category === S.cat; }), "context");
     var g1 = el("div", "n-group");
     g1.appendChild(el("h2", "n-h", "コンテキスト"));
     var l1 = el("div", "nf-list");
-    l1.appendChild(filterButton("すべて", Object.keys(ctxCounts).reduce(function (a, k) { return a + ctxCounts[k]; }, 0), !S.ctx, function () { S.ctx = ""; S.id = ""; renderPanel(); sync(); }));
+    l1.appendChild(filterButton("すべて", Object.keys(ctxCounts).reduce(function (a, k) { return a + ctxCounts[k]; }, 0), !S.ctx, function () { S.ctx = ""; S.id = ""; sync(); renderPanel(); }));
     CONTEXT_ORDER.concat(Object.keys(ctxCounts).filter(function (k) { return CONTEXT_ORDER.indexOf(k) < 0; })).forEach(function (c) {
       if (!ctxCounts[c]) return;
-      l1.appendChild(filterButton(c, ctxCounts[c], S.ctx === c, function () { S.ctx = S.ctx === c ? "" : c; S.id = ""; renderPanel(); sync(); }));
+      l1.appendChild(filterButton(c, ctxCounts[c], S.ctx === c, function () { S.ctx = S.ctx === c ? "" : c; S.id = ""; sync(); renderPanel(); }));
     });
-    g1.appendChild(l1); side.appendChild(g1);
+    g1.appendChild(l1); box.appendChild(g1);
 
     var catCounts = count(S.nodes.filter(function (n) { return !S.ctx || n.context === S.ctx; }), "category");
     var g2 = el("div", "n-group");
     g2.appendChild(el("h2", "n-h", "カテゴリ"));
     var l2 = el("div", "nf-list");
-    l2.appendChild(filterButton("すべて", Object.keys(catCounts).reduce(function (a, k) { return a + catCounts[k]; }, 0), !S.cat, function () { S.cat = ""; S.id = ""; renderPanel(); sync(); }));
+    l2.appendChild(filterButton("すべて", Object.keys(catCounts).reduce(function (a, k) { return a + catCounts[k]; }, 0), !S.cat, function () { S.cat = ""; S.id = ""; sync(); renderPanel(); }));
     var catKeys = Object.keys(catCounts);
     catKeys.sort(function (a, b) {
       var ia = CATEGORY_ORDER.indexOf(a), ib = CATEGORY_ORDER.indexOf(b);
@@ -134,9 +160,9 @@
       return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib);
     });
     catKeys.forEach(function (c) {
-      l2.appendChild(filterButton(c, catCounts[c], S.cat === c, function () { S.cat = S.cat === c ? "" : c; S.id = ""; renderPanel(); sync(); }));
+      l2.appendChild(filterButton(c, catCounts[c], S.cat === c, function () { S.cat = S.cat === c ? "" : c; S.id = ""; sync(); renderPanel(); }));
     });
-    g2.appendChild(l2); side.appendChild(g2);
+    g2.appendChild(l2); box.appendChild(g2);
 
     /* 確認状態(Houdini 実機で名前・パラメータを照合したか)。未確認が増えても探し分けられるように */
     var verBase = S.nodes.filter(function (n) { return (!S.ctx || n.context === S.ctx) && (!S.cat || n.category === S.cat); });
@@ -144,10 +170,10 @@
     var g3 = el("div", "n-group");
     g3.appendChild(el("h2", "n-h", "確認状態"));
     var l3 = el("div", "nf-list");
-    l3.appendChild(filterButton("すべて", verBase.length, !S.ver, function () { S.ver = ""; S.id = ""; renderPanel(); sync(); }));
-    l3.appendChild(filterButton("確認済み", okN, S.ver === "ok", function () { S.ver = S.ver === "ok" ? "" : "ok"; S.id = ""; renderPanel(); sync(); }));
-    l3.appendChild(filterButton("未確認", verBase.length - okN, S.ver === "unv", function () { S.ver = S.ver === "unv" ? "" : "unv"; S.id = ""; renderPanel(); sync(); }));
-    g3.appendChild(l3); side.appendChild(g3);
+    l3.appendChild(filterButton("すべて", verBase.length, !S.ver, function () { S.ver = ""; S.id = ""; sync(); renderPanel(); }));
+    l3.appendChild(filterButton("確認済み", okN, S.ver === "ok", function () { S.ver = S.ver === "ok" ? "" : "ok"; S.id = ""; sync(); renderPanel(); }));
+    l3.appendChild(filterButton("未確認", verBase.length - okN, S.ver === "unv", function () { S.ver = S.ver === "unv" ? "" : "unv"; S.id = ""; sync(); renderPanel(); }));
+    g3.appendChild(l3); box.appendChild(g3);
     window.requestAnimationFrame(function () { fitSide(side); });
     return side;
   }
@@ -157,24 +183,29 @@
     if (!side || !side.isConnected) return;
     side.classList.toggle("is-tall", side.scrollHeight > window.innerHeight - 32);
   }
-  window.addEventListener("resize", function () { fitSide(document.querySelector(".n-side")); });
+  window.addEventListener("resize", function () {
+    fitSide(document.querySelector(".n-side"));
+    var box = document.querySelector(".n-filters");
+    if (box && window.innerWidth >= 900) box.open = true;   // 広げたら、折りたたんだままにしない
+  });
 
   function nodeCard(n) {
     var li = el("li", "ncard");
     var b = el("button", "ncard-btn");
     b.type = "button";
     var head = el("div", "ncard-head");
-    head.appendChild(el("h3", "ncard-name", n.name));
+    head.appendChild(window.HRSearch.fill(el("h3", "ncard-name"), n.name, S.q));
     if (S.fav && S.fav.has(n.id)) { var star = el("span", "ncard-fav", "★"); star.setAttribute("aria-label", "お気に入り"); head.appendChild(star); }
     head.appendChild(el("span", "badge nctx", n.context));
     b.appendChild(head);
-    b.appendChild(el("p", "ncard-what", n.what));
+    b.appendChild(window.HRSearch.fill(el("p", "ncard-what"), n.what, S.q));
     var foot = el("div", "ncard-foot");
     foot.appendChild(el("span", "tag", n.category));
     foot.appendChild(el("span", "mono ntype", n.type || n.id));
     b.appendChild(foot);
     b.setAttribute("aria-label", n.name + "(" + n.context + "): 詳細を開く");
-    b.addEventListener("click", function () { S.id = n.id; renderPanel(true); sync(); });
+    b.setAttribute("data-node", n.id);
+    b.addEventListener("click", function () { openNode(n.id); });
     li.appendChild(b);
     return li;
   }
@@ -188,9 +219,21 @@
       var box = el("div", "empty");
       box.appendChild(el("strong", null, "条件に合うノードがありません"));
       box.appendChild(el("span", null, "検索語や絞り込みを変えてみてください。"));
+      var near = window.HRSearch.closest(S.nodes, function (n) { return n.name; }, S.q, 6);
+      if (near.length) {
+        var sug = el("div", "near");
+        sug.appendChild(el("span", "near-h", "もしかして"));
+        near.forEach(function (n) {
+          var c = el("button", "chip", n.name);
+          c.type = "button";
+          c.addEventListener("click", function () { openNode(n.id); });
+          sug.appendChild(c);
+        });
+        box.appendChild(sug);
+      }
       var b = el("button", "btn", "絞り込みを解除");
       b.type = "button";
-      b.addEventListener("click", function () { S.q = ""; S.ctx = ""; S.cat = ""; S.ver = ""; renderPanel(); sync(); });
+      b.addEventListener("click", function () { S.q = ""; S.ctx = ""; S.cat = ""; S.ver = ""; sync(); renderPanel(); });
       box.appendChild(el("div")).appendChild(b);
       main.appendChild(box);
       return;
@@ -223,19 +266,45 @@
     S.nodes.forEach(function (x) { m[x.name.toLowerCase()] = x; });
     return m;
   }
-  function openNode(id) { S.id = id; renderPanel(true); sync(); }
+  /* 開いてから描く(戻るボタンの名前が、履歴に書いた「前の画面」から決まるため)。前後の移動は履歴を増やさない */
+  function openNode(id, mode) { flush(); S.id = id; sync(mode); renderPanel(true); }
   function step(d) {
     var rows = S.rows, idx = rows.map(function (r) { return r.id; }).indexOf(S.id);
     if (rows.length < 2 || idx < 0) return;
-    openNode(rows[(idx + d + rows.length) % rows.length].id);
+    openNode(rows[(idx + d + rows.length) % rows.length].id, "replace");
   }
+
+  /* 詳細の一番上の帯: 前の画面へ戻るボタンと、今いる場所(コンテキスト・カテゴリは、その一覧へのリンク) */
+  function backBar(n) {
+    var bar = el("div", "backbar"), before = S.prev ? S.prev() : "";
+    if (before) {
+      var b = el("button", "btn", "← " + (before.length > 20 ? before.slice(0, 19) + "…" : before) + " に戻る");
+      b.type = "button"; b.title = "前の画面(" + before + ")に戻る";
+      b.addEventListener("click", function () { S.back(); });
+      bar.appendChild(b);
+    }
+    var nav = el("nav", "crumbs");
+    nav.setAttribute("aria-label", "今いる場所");
+    [["ノード", "", ""], [n.context, n.context, ""], [n.category, n.context, n.category]].forEach(function (c) {
+      var a = el("button", "crumb", c[0]);
+      a.type = "button";
+      a.addEventListener("click", function () { S.q = ""; S.ver = ""; S.ctx = c[1]; S.cat = c[2]; S.id = ""; sync(); renderPanel(); showTop(); });
+      nav.appendChild(a);
+    });
+    var cur = el("span", null, n.name);
+    cur.setAttribute("aria-current", "page");
+    nav.appendChild(cur);
+    bar.appendChild(nav);
+    return bar;
+  }
+  function showTop() { if (S.root.getBoundingClientRect().top < 0) S.root.scrollIntoView({ block: "start", behavior: "instant" }); }
 
   function itemPanel(n, rows) {
     var p = panel("np-item", "ITEM", "NODE-" + String(S.nodes.indexOf(n) + 1).padStart(3, "0"));
     var nav = el("div", "nd-nav");
     var back = el("button", "btn", "← 一覧へ");
     back.type = "button";
-    back.addEventListener("click", function () { S.id = ""; renderPanel(); sync(); });
+    back.addEventListener("click", function () { S.toList(); });
     var idx = rows.map(function (r) { return r.id; }).indexOf(n.id);
     var prev = el("button", "btn nd-prev", "← 前のノード"), next = el("button", "btn nd-next", "次のノード →");
     prev.type = next.type = "button";
@@ -469,9 +538,10 @@
     var cur = null;
     for (var i = 0; i < S.nodes.length; i++) if (S.nodes[i].id === S.id) cur = S.nodes[i];
     if (cur && rows.every(function (r) { return r.id !== cur.id; })) rows = S.nodes.slice();   // 絞り込みの外のノードを直接開いたとき
-    if (cur) renderDetail(main, cur, rows); else renderList(main);
+    if (cur) { main.appendChild(backBar(cur)); renderDetail(main, cur, rows); } else renderList(main);
+    root.classList.toggle("is-detail", !!cur);
     root.appendChild(main);
-    if (focusTitle) { var t = document.getElementById("ndetail-title"); if (t) { t.tabIndex = -1; t.focus(); } }
+    if (focusTitle) { var t = document.getElementById("ndetail-title"); if (t) { t.tabIndex = -1; t.focus({ preventScroll: true }); } showTop(); }
   }
 
   /* 公開 API。nodes.json の "nodes" 配列を受け取り、panel に描く。onChange(id) は選択の変化を app.js に知らせる(URL ハッシュ用) */
@@ -482,7 +552,8 @@
     });
     S.onChange = opts && opts.onChange;
     S.fav = opts && opts.fav && typeof opts.fav.has === "function" && typeof opts.fav.toggle === "function" ? opts.fav : null;
-    S.id = (opts && opts.id) || "";
+    S.prev = opts && opts.prev; S.back = opts && opts.back; S.toList = opts && opts.toList;
+    take((opts && opts.route) || {});
     renderPanel(false);
     if (!keysBound) { keysBound = true; document.addEventListener("keydown", onKey); }
   }
@@ -495,11 +566,21 @@
     if (document.querySelector("dialog[open]")) return;
     if (e.key === "n" || e.key === "N") { e.preventDefault(); step(e.key === "N" ? -1 : 1); }
   }
-  function select(id) {   // ハッシュの変化から。存在しない id は一覧に戻す
+  function take(r) {
+    S.q = r.q || ""; S.ctx = r.ctx || ""; S.cat = r.cat || ""; S.ver = r.ver || "";
+    S.id = S.nodes.some(function (n) { return n.id === r.id; }) ? r.id : "";
+  }
+  function select(route) {   // URL の変化から。存在しない id は一覧に戻す
     if (!S.root) return;
-    S.id = S.nodes.some(function (n) { return n.id === id; }) ? id : "";
+    var was = S.id;
+    window.clearTimeout(S.typing); S.typing = 0;
+    take(route);
     renderPanel(false);
+    if (was && !S.id) {   // 一覧へ戻ったら、開いていたノードのカードに焦点を戻す(キーボードで続きから見られる)
+      var card = S.root.querySelector('[data-node="' + was + '"]');
+      if (card) card.focus({ preventScroll: true });
+    }
   }
 
-  window.HRNodes = { mount: mount, select: select, renderChain: renderChain };
+  window.HRNodes = { mount: mount, hits: hits, flush: flush, select: select, renderChain: renderChain };
 })();
