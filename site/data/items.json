@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T01:11:03Z",
+ "generated_at": "2026-12-29T03:43:05Z",
  "sources": [
   {
    "id": "sidefx-news",
@@ -10,7 +10,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "sidefx-forum",
@@ -20,7 +20,7 @@
    "ok": true,
    "fetched": 15,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "sidefx-changelog-22",
@@ -30,7 +30,7 @@
    "ok": true,
    "fetched": 9,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "sidefx-changelog-21",
@@ -40,7 +40,7 @@
    "ok": true,
    "fetched": 1,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "sidefx-forum-learning",
@@ -50,7 +50,7 @@
    "ok": true,
    "fetched": 8,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "sidefx-forum-solaris-karma",
@@ -60,7 +60,7 @@
    "ok": true,
    "fetched": 10,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "sidefx-forum-copernicus",
@@ -70,7 +70,7 @@
    "ok": true,
    "fetched": 6,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "sidefx-forum-ja",
@@ -80,7 +80,7 @@
    "ok": true,
    "fetched": 9,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "entagma-site",
@@ -90,7 +90,7 @@
    "ok": true,
    "fetched": 0,
    "not_modified": true,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "qiita-houdini",
@@ -100,7 +100,7 @@
    "ok": true,
    "fetched": 4,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "zenn-houdini",
@@ -110,16 +110,15 @@
    "ok": true,
    "fetched": 20,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "youtube-sidefx",
    "name": "Houdini (SideFX)",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -127,9 +126,8 @@
    "name": "Entagma",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -137,9 +135,8 @@
    "name": "Junichiro Horikawa",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -147,9 +144,8 @@
    "name": "Nine Between",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -157,9 +153,8 @@
    "name": "IndyZone",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -167,9 +162,8 @@
    "name": "USD VFXパイプライン解説と各種インタビュー",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -177,9 +171,8 @@
    "name": "Konstantin Magnus",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -187,9 +180,8 @@
    "name": "Rohan Dalvi",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -197,9 +189,8 @@
    "name": "Radu Cius",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -207,9 +198,8 @@
    "name": "CG Artist Academy",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -217,9 +207,8 @@
    "name": "Simon Houdini",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -227,9 +216,8 @@
    "name": "Tim van Helsdingen",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -237,9 +225,8 @@
    "name": "Adrien Lambert",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -247,9 +234,8 @@
    "name": "Mark Fancher",
    "kind": "youtube",
    "tab": "tips",
-   "ok": true,
-   "fetched": 15,
-   "not_modified": false,
+   "ok": false,
+   "error": "HTTP 503 from www.youtube.com/feeds/videos.xml",
    "last_ok": "2026-12-28T01:11:03Z"
   },
   {
@@ -260,7 +246,7 @@
    "ok": true,
    "fetched": 8,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "github-sideeffects-houdiniengineforunreal",
@@ -270,7 +256,7 @@
    "ok": true,
    "fetched": 10,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "github-sideeffects-houdiniengineforunity",
@@ -280,7 +266,7 @@
    "ok": true,
    "fetched": 0,
    "not_modified": true,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "github-sideeffects-houdininiagara",
@@ -290,7 +276,7 @@
    "ok": true,
    "fetched": 8,
    "not_modified": false,
-   "last_ok": "2026-12-28T01:11:03Z"
+   "last_ok": "2026-12-29T03:43:05Z"
   },
   {
    "id": "x",
@@ -301,6 +287,42 @@
   }
  ],
  "items": [
+  {
+   "id": "30e2ea1650f4a46e",
+   "tab": "tips",
+   "kind": "rss",
+   "source_id": "sidefx-forum",
+   "source": "SideFX フォーラム",
+   "title": "Modeler 27 is out!",
+   "url": "https://www.sidefx.com/forum/topic/105413/",
+   "published": "2026-12-28T08:59:53Z",
+   "excerpt": "Modeler 27 for Houdini 22 is out. What's new: • PolyPen, rebuilt from scratch. Same gestures, but faster. Draw quads between points, bridge around corners, fill holes with a clean grid, and adjust th…",
+   "tags": [
+    "Forum"
+   ],
+   "lang": "en",
+   "first_seen": "2026-12-29T03:43:05Z"
+  },
+  {
+   "id": "2e2501a40bf3bae7",
+   "tab": "reference",
+   "kind": "github",
+   "source_id": "github-sideeffects-sidefxlabs",
+   "source": "SideFX Labs",
+   "title": "SideFX Labs: 22.0.547",
+   "url": "https://github.com/sideeffects/SideFXLabs/releases/tag/22.0.547",
+   "published": "2026-12-28T05:01:04Z",
+   "excerpt": "",
+   "tags": [
+    "GitHub",
+    "Release notes",
+    "Labs",
+    "H22.0",
+    "Pre-release"
+   ],
+   "lang": "en",
+   "first_seen": "2026-12-29T03:43:05Z"
+  },
   {
    "id": "yt:7spBPpXvmUc",
    "tab": "tips",
@@ -454,7 +476,7 @@
    "title": "Houdiniで3Dマンデルブロ-マンデルバルブ",
    "url": "https://qiita.com/jyouryuusui/items/94272d7b6e204a9e98c5",
    "published": "2026-12-25T14:12:51Z",
-   "excerpt": "はじめに マンデルブロ集合とは、数式を繰り返し計算したときに数値が無限に大きくならず、一定の範囲にとどまり続ける複素数の集まりのことです。 Wikipedia「マンデルブロ集合」より引用 数学、特に複素力学系におけるマンデルブロ集合（マンデルブロしゅうごう、英: Ma...",
+   "excerpt": "詳細Page https://jyouryuusui.github.io/mandelbulb_hip/technical.html はじめに マンデルブロ集合とは、数式を繰り返し計算したときに数値が無限に大きくならず、一定の範囲にとどまり続ける複素数の集まりのことです...",
    "tags": [
     "Qiita"
    ],
@@ -1817,26 +1839,6 @@
    ],
    "lang": "en",
    "first_seen": "2026-12-17T01:47:34Z"
-  },
-  {
-   "id": "1929e1e5c3d3f43e",
-   "tab": "reference",
-   "kind": "github",
-   "source_id": "github-sideeffects-sidefxlabs",
-   "source": "SideFX Labs",
-   "title": "SideFX Labs: 22.0.535",
-   "url": "https://github.com/sideeffects/SideFXLabs/releases/tag/22.0.535",
-   "published": "2026-12-16T05:01:06Z",
-   "excerpt": "",
-   "tags": [
-    "GitHub",
-    "Release notes",
-    "Labs",
-    "H22.0",
-    "Pre-release"
-   ],
-   "lang": "en",
-   "first_seen": "2026-12-16T09:31:04Z"
   },
   {
    "id": "69e383e728fd1970",
